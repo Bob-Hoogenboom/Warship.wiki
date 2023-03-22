@@ -1,1 +1,5 @@
-This will be the page for the stand-ups/downs
+Stand-up / downs
+Sprint Retrospectives
+Sprint Review
+Sprint planningen
+Sprint refinements
