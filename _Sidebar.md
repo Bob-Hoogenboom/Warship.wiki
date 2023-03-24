@@ -8,7 +8,7 @@
 ## **Project details**
 * [Notulen](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
 * [Code Conventions](https://bobbymakesgames.gitbook.io/unity-style-guide-and-code-conventions/)
-* [Agile Planning](https://trello.com/b/uDInhFlS/examen-marine)
+* [Agile Planning](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
 
 ## **Dev Documentatie**
 
