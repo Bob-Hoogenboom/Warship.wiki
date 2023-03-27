@@ -1,34 +1,40 @@
 # GitFlow
 
-## Wie is waar verantwoordelijk voor?
-Wij werken binnen het team met bepaalde taken.
+## Who has what resposibilities?
+We work with several roles within the team:
 * Lead Artist: Lucas
 * Lead Developer: Bob
 * Scrum master: Noa
 * Notulist: Diego
  
 ## Commits
-Wij pushen meerdere keren per dag commits naar github. Dit doen wij als we klaar zijn met een feature, tijdens test fases en aan het eind van elke dag. Dit doen wij om eventuele problemen te voorkomen die buiten onze controle vallen.
-Commits krijgen ook een professionele naam, zo kunnen andere developers bij houden wat jij precies pushes naar jouw branch.
+We push our work to Github multiple times a day. We mainly push our work when we are done working on a feature, are testing work and at the end of each day.
+Commits have professional naming, this way other developers can easily find your commit within your branch. 
 
 ## Pull Request
-Wij werken met pull requests vanuit github! Deze worden goedgekeurd door de Lead Developer of door een developer die niet heeft gewerkt aan die branch.
+We work with the Pull Request system in Github. A pull request can never be approved by yourself, this has to be done  by another developer who has not been involved in this feature.
 
 ## Branches
-Elke functie krijgt zijn eigen feature branch. Dit geldt dus voor elk apart kaartje in Trello. Al deze branches worden gebaseerd vanaf `develop` en niet vanaf `main`.
-Op deze manier zorgen we voor orde binnen de repository zonder dan collega's in dezelfde branch zullen werken.
+Every function gets its own feature branch, this applies to every single card in Trello. All these branches are based of the branch called `develop` en not the `main` branch. The `main` branch will only be used to upload the final product that will be released for the client. <br/> 
+In this way we create order within the repository en a clean work enviroment without errors. This also avoids other colleagues working on the same to-do or in the same branch.
 
-Deze branches krijgen ook allemaal een specifieke naam.<br/>
-* De naam van een nieuwe branch is `feature#[kaartnummer]_naam_to_do`.
-* De naam van een hotfix branch is `hotfix#[kaartnummer]_naam_to_do`.
+These new branches will get a specific new name, this name must be followd at all times.<br/>
+* The name of a new branch will be: `feature#[cardnumber]_name_to_do`.
+* The name of a new hotfix will be: `hotfix#[cardnumber]_name_to_do`. <br/>
+
+The name of your branch will be based of your to-do in Trello, in order to give these to-do's numbers we use a 'power-up' called `Card Number by Reenhanced`. This 'power-up' assign a number to every card in that Trello board.
+<p float="left">
+  <img src= https://user-images.githubusercontent.com/54799111/227916756-c6b757d3-8f2b-47ea-93e2-4191043361c3.png width= 30% height = auto/>
+  <img src= https://user-images.githubusercontent.com/54799111/227915662-8a2d6d05-95e7-4cd8-ac21-cd2d35ceb349.png width= 30% height = auto/>
+ </p>
 
 ## Release
-Aan het eind van elke sprint maken wij een release van ons product, zo kunnen wij bij houden hoe ver wij per release zijn.
-Releases maak je in Github zelf. Op de home page van de repository heb je een optie om een Release aan te maken van het huidige project.
-Dit wordt altijd in overleg gedaan met de rest van het team, nooit zelf een release maken.
+At the end of every sprint we will create a release of our product. This will be done in order to keep an eye out on our work per release.
+Releases are made in Github. In order to make a release you open the home page of your repository, on this home page there will be an option to create a release of the current project.
+A developer will never make a release on his own accord. This will always be done with the whole team.
 
 [_<img src = https://user-images.githubusercontent.com/54799111/227902973-924e2103-6d07-4cf6-94b2-954621120603.png width=25% height=auto><br/>_](https://github.com/Bob-Hoogenboom/Warship/releases)
 
-## Oplevering
+## Commissioning
 
-*Nader overleg*
+*Will be discussed*
