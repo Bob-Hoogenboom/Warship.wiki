@@ -31,4 +31,4 @@ Dit wordt altijd in overleg gedaan met de rest van het team, nooit zelf een rele
 
 ## Oplevering
 
-Het project zullen wij in de vorm van een app opleveren aan de klant. Deze app zullen wij in een aparte file sturen naar de klant en deze zal ook altijd beschikbaar zijn in de repository.
+*Nader overleg*
