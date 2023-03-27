@@ -27,7 +27,7 @@ Aan het eind van elke sprint maken wij een release van ons product, zo kunnen wi
 Releases maak je in Github zelf. Op de home page van de repository heb je een optie om een Release aan te maken van het huidige project.
 Dit wordt altijd in overleg gedaan met de rest van het team, nooit zelf een release maken.
 
-<img src = https://user-images.githubusercontent.com/54799111/227902973-924e2103-6d07-4cf6-94b2-954621120603.png width=25% height=auto><br/>
+[_<img src = https://user-images.githubusercontent.com/54799111/227902973-924e2103-6d07-4cf6-94b2-954621120603.png width=25% height=auto><br/>_](https://github.com/Bob-Hoogenboom/Warship/releases)
 
 ## Oplevering
 
