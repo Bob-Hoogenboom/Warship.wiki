@@ -11,6 +11,6 @@
 * [Code Conventions](https://bobbymakesgames.gitbook.io/unity-style-guide-and-code-conventions/)
 * [Agile Planning](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
 
-## **Dev Documentatie**
+## **Dev Documentation**
 
-## **Art Documentatie**
+## **Art Documentation**
