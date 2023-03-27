@@ -1,6 +1,6 @@
 # GitFlow
 
-## Who has what resposibilities?
+## Who has what responsibilities?
 We work with several roles within the team:
 * Lead Artist: Lucas
 * Lead Developer: Bob
