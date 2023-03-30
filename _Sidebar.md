@@ -10,7 +10,7 @@
 * [Notulen](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
 * [Code Conventions](https://bobbymakesgames.gitbook.io/unity-style-guide-and-code-conventions/)
 * [Agile Planning](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
-* [PipeLine Document](https://github.com/Bob-Hoogenboom/Warship/wiki/PipeLine-Document)
+* [PipeLine](https://github.com/Bob-Hoogenboom/Warship/wiki/PipeLine-Document)
 
 ## **Dev Documentation**
 
