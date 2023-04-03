@@ -9,7 +9,7 @@ The `Main Menu` currently consists out of 3 different buttons:
 
 ## MenuManager
 
-All 3 buttons have functions that either lead to another panel/menu, or will have another function like quitting the game. All these functions are handled in one single script called `MenuManager`.<br/>
+All 3 buttons in the `Main Menu` have functions that either lead to another panel/menu, or will have another function like quitting the game. All these functions are handled in one single script called `MenuManager`.<br/>
 The first function called `HandlePanels` manages the panels. This script can only access the panels that are added to the `nextpanel[]` list in the editor.
 ```cs
     [SerializeField] private GameObject[] nextPanel;
@@ -44,6 +44,62 @@ The third and last function is also a simple function called `QuitGame`. This fu
 <br/>
 
 ## Resolution Controller
+
+Within the `Resolution Controller` script we give the player the option to change their resolution within the game itself. This controller is handled in a dropdown menu within unity. This dropdown menu gives the player all the current available resolution options on their device. These resolutions are then added to a list and shown to the player.
+
+<img src="https://user-images.githubusercontent.com/54799111/229485498-f3d241dd-e4c8-4bd1-9921-906763dc10b9.png" width=45% height=auto><br/>
+
+In order to give the player this option, we wrote a script that gets the resolution and refreshrate of the players device. From there the player can choose an option to their liking. Most of this script is handled in the `Start` function provided by Unity itself. Within this function the code makes sure that every current available resolution and refreshrate option is added to the list and shown to the player.
+```cs
+[SerializeField] private TMP_Dropdown resolutionDropdown;
+
+    private Resolution[] _resolutions;
+    private List<Resolution> _filteredResolution;
+
+    private float _currentRefreshRate;
+    private int _currentResolutionIndex = 0;
+
+    private void Start()
+    {
+        _resolutions = Screen.resolutions;
+        _filteredResolution = new List<Resolution>();
+        
+        resolutionDropdown.ClearOptions();
+        _currentRefreshRate = Screen.currentResolution.refreshRate;
+
+        for (int i = 0; i < _resolutions.Length; i++)
+        {
+            if (_resolutions[i].refreshRate != _currentRefreshRate) continue;
+                _filteredResolution.Add(_resolutions[i]);
+        }
+
+        List<string> options = new List<string>();
+        for (int i = 0; i < _filteredResolution.Count; i++)
+        {
+            string resolutionOption = _filteredResolution[i].width + "x" + _filteredResolution[i].height + " " + _filteredResolution[i].refreshRate + " Hz";
+            options.Add(resolutionOption);
+            if (_filteredResolution[i].width != Screen.width && _filteredResolution[i].height != Screen.height) continue;
+                _currentResolutionIndex = i;
+        }
+        
+        resolutionDropdown.AddOptions(options);
+        resolutionDropdown.value = _currentResolutionIndex;
+        resolutionDropdown.RefreshShownValue();
+        
+    }
+```
+<br/>
+
+In order to actually apply this new chosen resolution, we also made a small function called `SetResolution` which sets the resolution to the chosen option from the available list.
+```cs
+    public void SetResolution(int resolutionIndex)
+    {
+        Resolution resolution = _filteredResolution[resolutionIndex];
+        Screen.SetResolution(resolution.width, resolution.height, true);
+    }
+```
+<br/>
+
 
 ## Screen Size Controller
 
