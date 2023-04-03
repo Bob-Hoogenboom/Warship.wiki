@@ -13,5 +13,6 @@
 * [PipeLine](https://github.com/Bob-Hoogenboom/Warship/wiki/PipeLine-Document)
 
 ## **Dev Documentation**
+* [User Interface](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-UI)
 
 ## **Art Documentation**
