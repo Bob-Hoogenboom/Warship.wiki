@@ -47,7 +47,9 @@ The third and last function is also a simple function called `QuitGame`. This fu
 
 Within the `Resolution Controller` script we give the player the option to change their resolution within the game itself. This controller is handled in a dropdown menu within unity. This dropdown menu gives the player all the current available resolution options on their device. These resolutions are then added to a list and shown to the player.
 
-<img src="https://user-images.githubusercontent.com/54799111/229485498-f3d241dd-e4c8-4bd1-9921-906763dc10b9.png" width=45% height=auto><br/>
+<img src="https://user-images.githubusercontent.com/54799111/229485498-f3d241dd-e4c8-4bd1-9921-906763dc10b9.png" width=45% height=auto>
+
+<br/>
 
 In order to give the player this option, we wrote a script that gets the resolution and refreshrate of the players device. From there the player can choose an option to their liking. Most of this script is handled in the `Start` function provided by Unity itself. Within this function the code makes sure that every current available resolution and refreshrate option is added to the list and shown to the player.
 ```cs
