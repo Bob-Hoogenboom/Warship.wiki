@@ -90,7 +90,7 @@ In order to give the player this option, we wrote a script that gets the resolut
 ```
 <br/>
 
-In order to actually apply this new chosen resolution, we also made a small function called `SetResolution` which sets the resolution to the chosen option from the available list.
+To actually apply this new chosen resolution, we also made a small function called `SetResolution` which sets the current resolution to the chosen option from the available list.
 ```cs
     public void SetResolution(int resolutionIndex)
     {
@@ -100,7 +100,8 @@ In order to actually apply this new chosen resolution, we also made a small func
 ```
 <br/>
 
-
 ## Screen Size Controller
+
+
 
 ## Audio 
