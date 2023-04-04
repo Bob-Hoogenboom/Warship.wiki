@@ -142,10 +142,241 @@ In order to keep the code simple for these three options, we made use of a switc
 ```
 ## Audio 
 
-Ofcourse within this game we also make use of different kind of audios
+Ofcourse within this game we also make use of different kind of audios.<br/>
+Currently we make use of 4 different audio outputs:
+* Master
+* System
+* Sound effect
+* BGM
+
+All of these audio outputs can be changed differently from each other in the option menu.<br/>
+In order to do this we used multiple scripts and assets. The first and most imporant will be the Mixer, this is an asset that is standardly built into Unity itself.
+
 
 ### Audio Manager
 
+```cs
+using System.Collections.Generic;
+using UnityEngine;
+
+/// <summary>
+/// Manages data getters and setters for the audio settings.
+/// </summary>
+public class AudioManager : MonoBehaviour
+{
+    [SerializeField] private Profiles profiles;
+
+    [SerializeField] private List<AudioSliders> audioSliders = new List<AudioSliders>();
+
+    private void Awake()
+    {
+        if (profiles == null) return;
+            profiles.SetProfile(profiles);
+    }
+
+    private void Start()
+    {
+        if (Settings.profile && Settings.profile.audioMixer == null) return;
+            Settings.profile.GetAudioLevels();
+    }
+
+    public void ApplyAudioChanges()
+    {
+        if (Settings.profile && Settings.profile.audioMixer == null) return;
+            Settings.profile.SaveAudioLevels();
+    }
+}
+```
+
 ### Audio Slider
 
+```cs
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+[RequireComponent(typeof(Slider))]
+public class AudioSliders : MonoBehaviour
+{
+    private Slider slider
+    {
+        get { return GetComponent<Slider>(); }
+    }
+
+    [Tooltip("This is the name of the exposed parameter")] 
+    [SerializeField] private string volumeName;
+    
+    [SerializeField] private TextMeshProUGUI volumeLabel;
+
+    private void Start()
+    {
+        ResetSliderValue();
+        slider.onValueChanged.AddListener(delegate
+        {
+            UpdateValueOnChange(slider.value);
+        });
+    }
+
+    public void UpdateValueOnChange(float value)
+    {
+        if (volumeLabel == null) return;
+            volumeLabel.text = Mathf.Round(value * 100.0f) + "%";
+
+        if (!Settings.profile) return;
+            Settings.profile.SetAudioLevels(volumeName, value);
+    }
+
+    public void ResetSliderValue()
+    {
+        if (!Settings.profile) return;
+            float volume = Settings.profile.GetAudioLevels(volumeName);
+            UpdateValueOnChange(volume);
+            slider.value = volume;
+    }
+} 
+```
+
 ### Audio Profiles
+
+```cs
+using UnityEngine;
+using UnityEngine.Audio;
+
+[System.Serializable]
+
+public class Volume
+{
+    public string AudioName;
+    public float AudioVolume = 1f;
+    public float TempVolume = 1f;
+}
+
+public class Settings
+{
+    public static Profiles profile;
+}
+/// <summary>
+/// Create a scriptable object to store the adjusted audio data in-game.
+/// </summary>
+[CreateAssetMenu(menuName = "Data/Create Profile")]
+public class Profiles : ScriptableObject
+{
+    [SerializeField] public AudioMixer audioMixer;
+    [SerializeField] private Volume[] volumeControl;
+
+    public bool SaveInPlayerPref = true;
+    public string PrefPrefix = "Settings_";
+    
+    public void SetProfile(Profiles profile)
+    {
+        Settings.profile = profile;
+    }
+    
+    /// <summary>
+    /// Changes the Audio level by name.
+    /// </summary>
+    /// <param name="name"></param>
+    /// <returns></returns>
+    public float GetAudioLevels(string name)
+    {
+        float volume = 1f;
+
+        if (!audioMixer)
+        {
+            return volume;
+        }
+        
+        for (int i = 0; i < volumeControl.Length; i++)
+        {
+            if (volumeControl[i].AudioName == name)
+            {
+                if (SaveInPlayerPref)
+                {
+                    if (PlayerPrefs.HasKey(PrefPrefix + volumeControl[i].AudioName))
+                    {
+                        volumeControl[i].AudioVolume = PlayerPrefs.GetFloat(PrefPrefix + volumeControl[i].AudioName);
+                    }
+                }
+                //resets the audio volume
+                volumeControl[i].TempVolume = volumeControl[i].AudioVolume;
+
+                //sets the mixer to match the volume
+                if (audioMixer)
+                {
+                    audioMixer.SetFloat(volumeControl[i].AudioName, Mathf.Log(volumeControl[i].AudioVolume) * 20f);
+                }
+                volume = volumeControl[i].AudioVolume;
+                break;
+            }
+        }
+        return volume;
+    }
+
+    /// <summary>
+    /// Changes all the audio levels.
+    /// </summary>
+    public void GetAudioLevels()
+    {
+        if (audioMixer)
+        {
+            for (int i = 0; i < volumeControl.Length; i++)
+            {
+                if (SaveInPlayerPref)
+                {
+                    if (PlayerPrefs.HasKey(PrefPrefix + volumeControl[i].AudioName))
+                    {
+                        volumeControl[i].AudioVolume = PlayerPrefs.GetFloat(PrefPrefix + volumeControl[i].AudioName);
+                    }
+                }
+                //resets the audio volume
+                volumeControl[i].TempVolume = volumeControl[i].AudioVolume;
+
+                //sets the mixer to match the volume
+                audioMixer.SetFloat(volumeControl[i].AudioName, Mathf.Log(volumeControl[i].AudioVolume) * 20f);
+            }
+        }
+    }
+
+    /// <summary>
+    /// Sets the audio level of the current scene with 'tempVolume' and changes it for the other scenes with 'volume'.
+    /// </summary>
+    /// <param name="name"></param>
+    /// <param name="volume"></param>
+    public void SetAudioLevels(string name, float volume)
+    {
+        if (audioMixer)
+        {
+            for (int i = 0; i < volumeControl.Length; i++)
+            {
+                if (volumeControl[i].AudioName == name)
+                {
+                    audioMixer.SetFloat(volumeControl[i].AudioName, Mathf.Log(volume) * 20f);
+                    volumeControl[i].TempVolume = volume;
+                    break;
+                }
+            }
+        }
+    }
+
+    /// <summary>
+    /// Saves the updated values into the scriptable object.
+    /// </summary>
+    public void SaveAudioLevels()
+    {
+        if (audioMixer)
+        {
+            float volume = 0f;
+            for (int i = 0; i < volumeControl.Length; i++)
+            {
+                volume = volumeControl[i].TempVolume;
+                if (SaveInPlayerPref)
+                {
+                    PlayerPrefs.SetFloat(PrefPrefix + volumeControl[i].AudioName, volume);
+                }
+                audioMixer.SetFloat(volumeControl[i].AudioName, Mathf.Log(volume) * 20f);
+                volumeControl[i].AudioVolume = volume;
+            }
+        }
+    }
+}
+```
