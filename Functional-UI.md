@@ -141,3 +141,11 @@ In order to keep the code simple for these three options, we made use of a switc
     }
 ```
 ## Audio 
+
+Ofcourse within this game we also make use of different kind of audios
+
+### Audio Manager
+
+### Audio Slider
+
+### Audio Profiles
