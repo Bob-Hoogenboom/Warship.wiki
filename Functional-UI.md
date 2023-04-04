@@ -104,6 +104,40 @@ To actually apply this new chosen resolution, we also made a small function call
 
 ## Screen Size Controller
 
+By creating the script `ScreenSizeController` we give the player the option to play the game in different screen sizes. The player currently gets three options in-game: 
+* FullScreen
+* Windowed
+* FullScreen Window 
 
+All three of these options are all handled by the `ScreenSizeController` script and then used in the MenuManager object in the editor.
+In order to keep the code simple for these three options, we made use of a switch case. Before we call the switch case, we made sure that the game always start on full screen to give the player the best gaming experience.
+```cs
+    [SerializeField] private TMP_Dropdown Dropdown;
+    private int _screenMode;
 
+    private void Awake()
+    {
+        Dropdown.value = 0;
+    }
+
+    public void setScreenSize()
+    {
+        _screenMode = Dropdown.value;
+        switch (_screenMode)
+        {
+            case 0:
+                Dropdown.value = 0;
+                Screen.fullScreenMode = FullScreenMode.ExclusiveFullScreen;
+                break;
+            case 1:
+                Dropdown.value = 1;
+                Screen.fullScreenMode = FullScreenMode.Windowed;
+                break;
+            case 2:
+                Dropdown.value = 2;
+                Screen.fullScreenMode = FullScreenMode.FullScreenWindow;
+                break;
+        }
+    }
+```
 ## Audio 
