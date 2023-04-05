@@ -218,7 +218,9 @@ public class AudioSliders : MonoBehaviour
             UpdateValueOnChange(slider.value);
         });
     }
+```
 
+```cs
     public void UpdateValueOnChange(float value)
     {
         if (volumeLabel == null) return;
@@ -227,7 +229,9 @@ public class AudioSliders : MonoBehaviour
         if (!Settings.profile) return;
             Settings.profile.SetAudioLevels(volumeName, value);
     }
+```
 
+```cs
     public void ResetSliderValue()
     {
         if (!Settings.profile) return;
@@ -257,6 +261,9 @@ public class Settings
 {
     public static Profiles profile;
 }
+```
+
+```cs
 /// <summary>
 /// Create a scriptable object to store the adjusted audio data in-game.
 /// </summary>
@@ -274,6 +281,9 @@ public class Profiles : ScriptableObject
         Settings.profile = profile;
     }
     
+```
+
+```cs
     /// <summary>
     /// Changes the Audio level by name.
     /// </summary>
@@ -314,6 +324,10 @@ public class Profiles : ScriptableObject
         return volume;
     }
 ```
+
+
+
+```cs
     /// <summary>
     /// Changes all the audio levels.
     /// </summary>
@@ -339,7 +353,9 @@ public class Profiles : ScriptableObject
         }
     }
 ```
-```
+
+
+```cs
     /// <summary>
     /// Sets the audio level of the current scene with 'tempVolume' and changes it for the other scenes with 'volume'.
     /// </summary>
@@ -361,7 +377,9 @@ public class Profiles : ScriptableObject
         }
     }
 ```
-```
+
+
+```cs
     /// <summary>
     /// Saves the updated values into the scriptable object.
     /// </summary>
