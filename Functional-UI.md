@@ -190,6 +190,8 @@ public class AudioManager : MonoBehaviour
 
 ### Audio Slider
 
+In order to actually change the volumes within the game we had to create a few sliders in Unity. These sliders had to send their value to the Unity mixer to change the actual volume itself.
+
 ```cs
 using TMPro;
 using UnityEngine;
@@ -311,7 +313,7 @@ public class Profiles : ScriptableObject
         }
         return volume;
     }
-
+```
     /// <summary>
     /// Changes all the audio levels.
     /// </summary>
@@ -336,7 +338,8 @@ public class Profiles : ScriptableObject
             }
         }
     }
-
+```
+```
     /// <summary>
     /// Sets the audio level of the current scene with 'tempVolume' and changes it for the other scenes with 'volume'.
     /// </summary>
@@ -357,7 +360,8 @@ public class Profiles : ScriptableObject
             }
         }
     }
-
+```
+```
     /// <summary>
     /// Saves the updated values into the scriptable object.
     /// </summary>
