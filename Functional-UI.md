@@ -220,6 +220,7 @@ public class AudioSliders : MonoBehaviour
     }
 ```
 
+In-game we actually want to save the news changed values to the scriptable object, so with this small function we update the given values to the profile and keep it there until the player changes the values once again.
 ```cs
     public void UpdateValueOnChange(float value)
     {
@@ -231,6 +232,7 @@ public class AudioSliders : MonoBehaviour
     }
 ```
 
+While this setting is not currently used, this feature will be added in the future. This function can be user for the player so that the changed volume can be reset back to the original values before it was changed.
 ```cs
     public void ResetSliderValue()
     {
@@ -262,6 +264,7 @@ public class Settings
     public static Profiles profile;
 }
 ```
+
 
 ```cs
 /// <summary>
