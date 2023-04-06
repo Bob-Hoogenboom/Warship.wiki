@@ -3,7 +3,7 @@
 ## [**Home**](https://github.com/Bob-Hoogenboom/Warship/wiki)
 
 ## **Design**
-* [Game Concept](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+* [Game Concept]()
 
 ## **Project details**
 * [Gitflow](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
