@@ -4,6 +4,8 @@
 
 ## **Design**
 * [Game Concept](https://github.com/Bob-Hoogenboom/Warship/wiki/Game-Concept)
+* [Technical Design](https://github.com/Bob-Hoogenboom/Warship/wiki/Technical-Design)
+* [Functional Design](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-Design)
 
 ## **Project details**
 * [Gitflow](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
