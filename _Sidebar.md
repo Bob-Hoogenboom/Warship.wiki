@@ -3,7 +3,7 @@
 ## [**Home**](https://github.com/Bob-Hoogenboom/Warship/wiki)
 
 ## **Design**
-* [Game Concept]()
+* [Game Concept](https://github.com/Bob-Hoogenboom/Warship/wiki/Game-Concept)
 
 ## **Project details**
 * [Gitflow](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
