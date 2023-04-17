@@ -35,6 +35,4 @@ A developer will never make a release on his own accord. This will always be don
 
 [_<img src = https://user-images.githubusercontent.com/54799111/227902973-924e2103-6d07-4cf6-94b2-954621120603.png width=25% height=auto><br/>_](https://github.com/Bob-Hoogenboom/Warship/releases)
 
-## Commissioning
-
-*Will be discussed*
+_Source: [USB by Bob Hoogenboom](https://bobbymakesgames.gitbook.io/unity-style-guide-and-code-conventions/~/changes/JHSQdPXfNVtOWaDX3vKP/)_
