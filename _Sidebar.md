@@ -10,7 +10,7 @@
 ## **Project details**
 * [Gitflow](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
 * [Notulen](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
-* [Code Conventions](#)
+* [Code Conventions](https://github.com/Bob-Hoogenboom/Warship/wiki/Code-Conventions)
 * [Agile Planning](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
 * [PipeLine](https://github.com/Bob-Hoogenboom/Warship/wiki/PipeLine-Document)
 
