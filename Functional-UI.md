@@ -246,6 +246,9 @@ While this setting is not currently used, this feature will be added in the futu
 
 ### Audio Profiles
 
+In order to save the settings preferred by the Player, we make use of scriptable objects called `Audio Profiles`. These profiles save these changed settings across all the scenes as long as the player saves these changes. <br>
+In order to save a newly chosen volume leven, We use two different floats; we use the float called `AudioVolume` as the current volume level of the game, and we use a second float for called the `TempVolume` which is the value to which the player chooses to change the volume level.
+
 ```cs
 using UnityEngine;
 using UnityEngine.Audio;
@@ -264,6 +267,9 @@ public class Settings
     public static Profiles profile;
 }
 ```
+
+The scriptable objects called `Audio Profiles` can be made in Unity itself in the Asset menu. Assets >> Create >> Data >> Create Profile. <br>
+These `Audio Profiles` directly change the Audio Mixer within Unity. The changes that the player made in the `Audio Profile` will be sent from this object to the `Audio Mixer` for each different audio that we choose to create. 
 
 
 ```cs
@@ -285,6 +291,8 @@ public class Profiles : ScriptableObject
     }
     
 ```
+
+
 
 ```cs
     /// <summary>
@@ -358,6 +366,7 @@ public class Profiles : ScriptableObject
 ```
 
 
+
 ```cs
     /// <summary>
     /// Sets the audio level of the current scene with 'tempVolume' and changes it for the other scenes with 'volume'.
@@ -381,6 +390,7 @@ public class Profiles : ScriptableObject
     }
 ```
 
+This small function saves the updated values into the scriptable object, this overwrites the old values when it is saved by the player.
 
 ```cs
     /// <summary>
