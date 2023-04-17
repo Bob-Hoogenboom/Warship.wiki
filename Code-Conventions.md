@@ -8,8 +8,7 @@ Naming conventions should be treated as law. A project that conforms to a naming
 <br>public = PascalCase
 <br>private = _camelCase
 <br>[SerializeField] private = camelCase
-
-One Exception is UnityEvents which use camelCase and start with 'on'
+<br>UnityEvents = [on]PascalCase
 
 # Naming examples:
 
