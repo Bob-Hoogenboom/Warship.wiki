@@ -7,3 +7,6 @@
 * [_Gitflow_](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
 * [_Notule_](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
 * [_Agile Planning_](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
+
+
+#Further documentation can be found in our custom [Gitbook](https://bobbymakesgames.gitbook.io/unity-style-guide-and-code-conventions/~/changes/JHSQdPXfNVtOWaDX3vKP/code-naming-conventions)
