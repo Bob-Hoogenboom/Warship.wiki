@@ -390,7 +390,7 @@ public class Profiles : ScriptableObject
     }
 ```
 
-This small function saves the updated values into the scriptable object, this overwrites the old values when it is saved by the player.
+This small function saves the updated values into the scriptable object, this overwrites the old values when it is saved by the player. This value is changed individually for every other audio. This way we can always add more audio mixers or audio sources.
 
 ```cs
     /// <summary>
