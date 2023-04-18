@@ -292,7 +292,9 @@ public class Profiles : ScriptableObject
     
 ```
 
-This function makes sure every audio level is changed indiviually from the other, this also makes the audio system expandable in the future.
+This function makes sure every audio level is changed indiviually from the other, this also makes the audio system expandable in the future. We as developers only have to add a new group within the Audio mixer, and from there we assign this griup to the audio files that you wish to have within this group. When you change the audio, this audio file will have its value changed according to this group.
+<img src="https://user-images.githubusercontent.com/54799111/232784587-6b952b73-bfde-4513-9c60-2d1fa9fe9362.png" width=45% height=auto>
+
 
 ```cs
     /// <summary>
@@ -336,7 +338,7 @@ This function makes sure every audio level is changed indiviually from the other
     }
 ```
 
-
+This small function makes sure that the player changed values are actually applied in game. This is remembered even when you close the game, the profile will still exist in the game.
 
 ```cs
     /// <summary>
@@ -365,7 +367,7 @@ This function makes sure every audio level is changed indiviually from the other
     }
 ```
 
-These small functions saves the updated values into the scriptable object, this overwrites the old values when it is saved by the player.
+These small functions saves the updated values into the scriptable object, this overwrites the old values when it is saved by the player. THese new updated values are only saved when the player clicks on the button that has the `SaveAudioLevels()` function attached to it in a `OnCliCk()` event.
 
 ```cs
     /// <summary>
