@@ -294,7 +294,7 @@ public class Profiles : ScriptableObject
 
 This function makes sure every audio level is changed indiviually from the other, this also makes the audio system expandable in the future. We as developers only have to add a new group within the Audio mixer, and from there we assign this griup to the audio files that you wish to have within this group. When you change the audio, this audio file will have its value changed according to this group.<br>
 
-<img src="https://user-images.githubusercontent.com/54799111/232784587-6b952b73-bfde-4513-9c60-2d1fa9fe9362.png" width=45% height=auto>
+<img src="https://user-images.githubusercontent.com/54799111/232784587-6b952b73-bfde-4513-9c60-2d1fa9fe9362.png" width=65% height=auto>
 
 
 ```cs
