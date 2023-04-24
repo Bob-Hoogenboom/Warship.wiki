@@ -16,7 +16,7 @@
 
 ## **Dev Documentation**
 * [User Interface](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-UI)
-* [Health Manager (once the Health Manager is removed this also needs to be thrown away](https://github.com/Bob-Hoogenboom/Warship/wiki/Health-Manager)
+* [Health Manager](https://github.com/Bob-Hoogenboom/Warship/wiki/Health-Manager)
 * [Turn Manager](https://github.com/Bob-Hoogenboom/Warship/wiki/Turn-Manager)
 
 ## **Art Documentation**
