@@ -17,6 +17,6 @@
 ## **Dev Documentation**
 * [User Interface](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-UI)
 * [Health Manager](https://github.com/Bob-Hoogenboom/Warship/wiki/Health-Manager)
-* [Turn Manager] (https://github.com/Bob-Hoogenboom/Warship/wiki/Turn-Manager)
+* [Turn Manager](https://github.com/Bob-Hoogenboom/Warship/wiki/Turn-Manager)
 
 ## **Art Documentation**
