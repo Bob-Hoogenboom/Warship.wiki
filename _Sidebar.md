@@ -17,6 +17,5 @@
 ## **Dev Documentation**
 * [User Interface](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-UI)
 * [Health Manager](https://github.com/Bob-Hoogenboom/Warship/wiki/Health-Manager)
-* [Stats](https://github.com/Bob-Hoogenboom/Warship/wiki/Stats)
 
 ## **Art Documentation**
