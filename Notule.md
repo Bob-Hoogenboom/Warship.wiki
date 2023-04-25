@@ -61,4 +61,7 @@ https://docs.google.com/presentation/d/1asywZUGVFPOpWlGa40N8pxyK9cXS7lSr/edit#sl
 
 Sprint Review 3:<br/>
 ## Sprint planning
+
+### Sprint 1
+
 ## Sprint refinements
