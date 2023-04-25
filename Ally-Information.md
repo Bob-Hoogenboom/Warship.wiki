@@ -1,8 +1,26 @@
 ## Ally Information
 In order to check the information of the selected allied ship, we built a script that activated a part of the UI which shows the exact information needed of every individual ship.<br>
 
+Ofcourse these variables need to be assigned in the Unity editor aswell. 
+The `EnemyManager` script needs to be assigned to an UI panel within the canvas of your game. Once assigned you will get see 4 empty variables.
+* Health Slider
+* Current Profile Picture
+* Active Ship
+* Current Image
+
+<br>
+
+Out of these 4 options you will need to fill 2 yourself; The `Health Slider` and the `Current Profile Picture`.
+These two are not assigned by the script, and will not work if not assigned properly.
+<br>
+
+To find these you will need to add a health slider within the UI element which tracks the health of the selected ship, and a blank image with no sprite.
+
+![image](https://user-images.githubusercontent.com/54799111/234265303-04df9d3f-6980-4cee-8d6b-6153af0cc095.png)
 
 ```cs
+public class EnemyManager : MonoBehaviour
+{
     [SerializeField] private Slider healthSlider;
     [SerializeField] private Image currentProfilePicture;
     [SerializeField] private Ship activeShip;
@@ -32,4 +50,5 @@ In order to check the information of the selected allied ship, we built a script
         currentImage = activeShip.GetComponent<Ship>().profileTag;
         currentProfilePicture.sprite = currentImage;
     }
+}
 ```
