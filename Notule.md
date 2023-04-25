@@ -90,7 +90,11 @@ Sprint Review 3:<br/>
 
 > Week 1
 
-> Week 1
+***
+> Week 2
+
+***
+> Week 3
 
 ***
 ## Sprint refinements
