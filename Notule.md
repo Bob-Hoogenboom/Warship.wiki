@@ -57,6 +57,7 @@ Sprint Review 1:<br/>
 https://docs.google.com/presentation/d/199HyY0CpRulW5kLHDQEIFqCVYP3UKEBvLAPfupFg9dE/edit#slide=id.g209e7de5e2b_2_126
 
 Sprint Review 2:<br/>
+https://docs.google.com/presentation/d/1asywZUGVFPOpWlGa40N8pxyK9cXS7lSr/edit#slide=id.g2390d73f15a_0_0
 
 Sprint Review 3:<br/>
 ## Sprint planning
