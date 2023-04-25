@@ -64,4 +64,33 @@ Sprint Review 3:<br/>
 
 ### Sprint 1
 
+> Week 1
+* Project Setup
+* Concept
+* Art style
+
+> Week 2
+* Block outs
+* Base features
+***
+### Sprint 2
+
+> Week 1
+* Complete game-loop
+
+> Week 2
+* Level Design
+* Battle System Polish
+
+> Week 3
+* More Polish
+* Replace Blockouts
+***
+### Sprint 3
+
+> Week 1
+
+> Week 1
+
+***
 ## Sprint refinements
