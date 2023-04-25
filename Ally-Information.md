@@ -16,13 +16,27 @@ These two are not assigned by the script, and will not work if not assigned prop
 
 To find these you will need to add a health slider within the UI element which tracks the health of the selected ship, and a blank image with no sprite.
 
-![image](https://user-images.githubusercontent.com/54799111/234265303-04df9d3f-6980-4cee-8d6b-6153af0cc095.png)
+<img src="https://user-images.githubusercontent.com/54799111/234265303-04df9d3f-6980-4cee-8d6b-6153af0cc095.png" width=45% height=auto>
+
 <br>
+
+In order for the script to actually get the image and ship object, you need to assign the `GetSelectedShip()` in an event from another script, this script is called the `SelectionManager`, this script will be assigned to an empty gameobject.<br>
+First you will need to activate the UI element which the `AllyInformationHandler` is assigned, from there you will access `GetSelectedShip()` in an `Unity Event`. 
+
+<img src="https://user-images.githubusercontent.com/54799111/234279145-09880295-c657-405c-b88a-57b4a3ca5d48.png" width=45% height=auto>
+
+<br>
+
+After that all of the above instructions are completed, make sure every ship has the needed `Profile Tag` and `Healthbar Slider` assigned on their gameobject. This can all be done in the `Ship` script
+* The profile tag is the profile picture of every ship, this way you can identify every ship.
+* The healthbar slider is the value slider next to the profile picture which shows how much health the selected ship currently has.<br>
+<img src="https://user-images.githubusercontent.com/54799111/234281139-7fe41829-77c3-4dce-98bb-76e36d202964.png" width=45% height=auto>
+
 
 
 ## Code
 ```cs
-public class EnemyManager : MonoBehaviour
+public class AllyInformationHandler : MonoBehaviour
 {
     [SerializeField] private Slider healthSlider;
     [SerializeField] private Image currentProfilePicture;
