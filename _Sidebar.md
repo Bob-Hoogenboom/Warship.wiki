@@ -8,6 +8,7 @@
 * [Technical Design](https://github.com/Bob-Hoogenboom/Warship/wiki/Technical-Design)
 
 ## **Project details**
+* [HexagonGridSystem](https://github.com/Bob-Hoogenboom/Warship/wiki/Hexagon-Grid-System)
 * [Gitflow](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
 * [Notulen](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
 * [Code Conventions](https://github.com/Bob-Hoogenboom/Warship/wiki/Code-Conventions)
