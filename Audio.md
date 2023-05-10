@@ -7,7 +7,7 @@ Currently we make use of 4 different audio outputs:
 * Sound effect
 * BGM
 
-All of these audio outputs can be changed differently from each other in the option menu.<br/>
+All of these audio outputs can be changed differently from each other in the option menu. If you want the values of these outputs to change, make sure to assign correct tag to each individual sound effect (mp3 file). Otherwise the Audio Editor is not effective.<br/>
 In order to do this we used multiple scripts and assets. The first and most imporant will be the Mixer, this is an asset that is standardly built into Unity itself.
 
 
