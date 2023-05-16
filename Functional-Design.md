@@ -1,4 +1,4 @@
-# functional design
+# Functional design
 
 ---
 
@@ -33,8 +33,9 @@ Questable
 - - - Faye den Hartog
 - - - Wim Op 't Land
 - - Developer
-- - - Diego Ramón Schluter (Notulist (What is english word?))
+- - - Diego Ramón Schluter (Note taker)
 - - - Robin Knol
+- - - Bob Hoogenboom
 
 ---
 
