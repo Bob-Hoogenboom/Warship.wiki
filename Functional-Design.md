@@ -27,11 +27,12 @@ Questable
 - Product owner:
 - - Bob HoogenBoom (Lead Developer)
 - - Lucas de Kuyper (Lead Artist)
-- Staff
+- Team
 - - Artist
 - - - Noa Doorenspleet (Scrum master)
 - - - Faye den Hartog
 - - - Wim Op 't Land
+- - - Lucas de Kuyper
 - - Developer
 - - - Diego Ramón Schluter (Note taker)
 - - - Robin Knol
