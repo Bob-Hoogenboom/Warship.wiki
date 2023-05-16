@@ -7,8 +7,10 @@ For our Design we want to make a Turn-Based Strategy game with Hexagon Tiles. We
 
 we remade the Tile System 2 Times. As I looked at the Hexagon Tiles that were created with the tool I figured out that its just as a square tile system but with an offset every other row. And from a previous project I knew how to make a normal square grid so I started making a square grid with tiles the size of the Hexagons Diameter. 
 
+<p float="left">
+  <img src= https://github.com/Bob-Hoogenboom/Warship/assets/55579218/bd32b58a-2dcc-4642-9fd4-dd5a1b9821bc width= 75% height = auto/>
+ </p>
 
-![SquareGridProblem](https://github.com/Bob-Hoogenboom/Warship/assets/55579218/bd32b58a-2dcc-4642-9fd4-dd5a1b9821bc)
 
 I eyeballed the diameter value a bit the first time. after making the grid I had a hard time figuring out how the player could move the ships around and after a few trials and errors I kind off gave up on this attempt as I saw a lot of ways I could have done this different and I was very stuck with the code I had settled on this attempt.
 
