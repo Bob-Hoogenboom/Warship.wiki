@@ -1,1 +1,22 @@
-Technical Design
+## #General
+
+For our Design we want to make a Turn-Based Strategy game with Hexagon Tiles. We quickly found a cool tool that generates Hexagon Tiles like Unity's terrain tool with just a simple Material. However letting the player move across these generated Tiles proved to be a challenge as the Tiles hold little information once they are created.
+
+## #Tile System
+### 1st attempt
+
+we remade the Tile System 2 Times. As I looked at the Hexagon Tiles that were created with the tool I figured out that its just as a square tile system but with an offset every other row. And from a previous project I knew how to make a normal square grid so I started making a square grid with tiles the size of the Hexagons Diameter. 
+
+//example square offset image*
+
+I eyeballed the diameter value a bit the first time. after making the grid I had a hard time figuring out how the player could move the ships around and after a few trials and errors I kind off gave up on this attempt as I saw a lot of ways I could have done this different and I was very stuck with the code I had settled on this attempt.
+
+### 2nd attempt
+
+I found a Tutorial about how to make a hexagon tile movement system. I looked trough the tutorial and tied it to the already excisiting Hexagon Tile terrain tool. The hexagons do keep track of their positions once they are created and I can get their Material properties too. So I made a system that checks which Tiles have the 'Water' material and then it instantiates a Tile prefab on the exact center of every Tile with the 'water' material. The prefab is needed to store and get information about the tile on the go.
+
+//image of water Tileprefabs*
+
+
+
+
