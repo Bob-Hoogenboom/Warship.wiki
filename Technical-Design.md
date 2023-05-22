@@ -13,12 +13,16 @@ we remade the Tile System 2 Times. As I looked at the Hexagon Tiles that were cr
 
 I eyeballed the diameter value a bit the first time. after making the grid I had a hard time figuring out how the player could move the ships around and after a few trials and errors I kind off gave up on this attempt as I saw a lot of ways I could have done this different and I was very stuck with the code I had settled on this attempt.
 
+<p float="left">
+  <img src= https://github.com/Bob-Hoogenboom/Warship/assets/55579218/44d331ae-afb2-4216-8c4c-ced6e279e7a7 width= 55% height = auto/>
+ </p>
+
 ### 📄2nd attempt
 
 I found a Tutorial about how to make a hexagon tile movement system. I looked trough the tutorial and tied it to the already excisiting Hexagon Tile terrain tool. The hexagons do keep track of their positions once they are created and I can get their Material properties too. So I made a system that checks which Tiles have the 'Water' material and then it instantiates a Tile prefab on the exact center of every Tile with the 'water' material. The prefab is needed to store and get information about the tile on the go.
 
 <p float="left">
-  <img src= https://github.com/Bob-Hoogenboom/Warship/assets/55579218/0512025b-a58e-4b3a-9749-8046d657193f width= 60% height = auto/>
+  <img src= https://github.com/Bob-Hoogenboom/Warship/assets/55579218/0512025b-a58e-4b3a-9749-8046d657193f width= 55% height = auto/>
  </p>
 
 
