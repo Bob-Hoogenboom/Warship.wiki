@@ -7,7 +7,7 @@ After deciding on the Hexagon grid style we began doing research on how to achie
 <img alt= "HexTileMap.png" src= https://user-images.githubusercontent.com/55579218/232503247-e42a996f-2ba7-4f3c-ada5-1c0355cb6461.png width = 60%>
 <br><sub>Hex Tile Map tool in editor</sub>
 
-### Grid Coordinates
-Just like a square grid its easiest to work with coordinates. It makes movement between tiles and calculations a lot easier.
+### Hexagon Grid
+
 
   
