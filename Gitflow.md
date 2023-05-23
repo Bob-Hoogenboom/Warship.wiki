@@ -2,10 +2,10 @@
 
 ## Who has what responsibilities?
 We work with several roles within the team:
-* Lead Artist: Lucas
-* Lead Developer: Bob
-* Scrum master: Noa
-* Notulist: Diego
+* Lead Artist: ~Lucas~ `Noa`
+* Lead Developer: `Bob`
+* Scrum master: ~Noa~ `Wim`
+* Notulist: `Diego`
  
 ## Commits
 We push our work to Github multiple times a day. We mainly push our work when we are done working on a feature, are testing work and at the end of each day.
@@ -35,4 +35,7 @@ A developer will never make a release on his own accord. This will always be don
 
 [_<img src = https://user-images.githubusercontent.com/54799111/227902973-924e2103-6d07-4cf6-94b2-954621120603.png width=25% height=auto><br/>_](https://github.com/Bob-Hoogenboom/Warship/releases)
 
-_Source: [USB by Bob Hoogenboom](https://bobbymakesgames.gitbook.io/unity-style-guide-and-code-conventions/~/changes/JHSQdPXfNVtOWaDX3vKP/)_
+<p>
+Source:
+<a href="https://bobbymakesgames.gitbook.io/unity-style-guide-and-code-conventions/~/changes/JHSQdPXfNVtOWaDX3vKP/" target="_blank"> USB by Bob Hoogenboom</a>
+</p>
