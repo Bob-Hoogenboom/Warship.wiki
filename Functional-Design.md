@@ -24,19 +24,20 @@ Client:
 - Koninklijke Marine
 
 Questable
-- Product owner:
-- - Bob HoogenBoom (Lead Developer)
-- - Lucas de Kuyper (Lead Artist)
-- Team
-- - Artist
-- - - Noa Doorenspleet (Scrum master)
-- - - Faye den Hartog
-- - - Wim Op 't Land
-- - - Lucas de Kuyper
-- - Developer
-- - - Diego Ramón Schluter (Note taker)
-- - - Robin Knol
-- - - Bob Hoogenboom
+Product owner:
+- Bob HoogenBoom (Lead Developer)
+- Lucas de Kuyper (Lead Artist)
+
+Team
+- Artists
+> - Noa Doorenspleet (Scrum master)
+> - Faye den Hartog
+> - Wim Op 't Land
+> - Lucas de Kuyper
+- Developers
+> - Diego Ramón Schluter (Note taker)
+> - Robin Knol
+> - Bob Hoogenboom
 
 ---
 
