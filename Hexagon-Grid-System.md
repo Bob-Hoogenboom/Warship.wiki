@@ -4,7 +4,7 @@ This system is the basis for our core game mechanics. We decided on a hexagon gr
 ### Hex Tile Map
 After deciding on the Hexagon grid style we began doing research on how to achieve the best looking result in Unity 3D. We found a tool from 2017 that generates Hexagon shapes from standard materials. after importing the tool in Unity 2021 it almost worked immediately after fixing some small issues. Its easy to use because its structured like the Unity Terrain Tool.
 
-<img alt= "HexTileMap.png" src= https://user-images.githubusercontent.com/55579218/232503247-e42a996f-2ba7-4f3c-ada5-1c0355cb6461.png width = 60%>
+<img alt= "HexTileMap.png" src= https://github.com/Bob-Hoogenboom/Warship/assets/55579218/1fb80b8b-3e7a-46d9-beb2-90ca6f5f2c9b width = 75%>
 <br><sub>Hex Tile Map tool in editor</sub>
 
 ### Hexagon Grid
