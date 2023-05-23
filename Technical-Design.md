@@ -25,5 +25,7 @@ I found a Tutorial about how to make a hexagon tile movement system. I looked tr
   <img src= https://github.com/Bob-Hoogenboom/Warship/assets/55579218/0512025b-a58e-4b3a-9749-8046d657193f width= 55% height = auto/>
  </p>
 
+More detail about this attempt can be found in [Hexagon-Grid-System](https://github.com/Bob-Hoogenboom/Warship/wiki/Hexagon-Grid-System)
+
 
 
