@@ -65,3 +65,25 @@ Negative Feedback:
 
 ***
 
+### User-Test by Bobby<br>
+
+Name tester: Sjors Hoogenboom<br>
+Date: 23-05-2023, 16:20 <br>
+Version: V1.1.2 <br>
+
+Sjors laughed at the place holder Mario64 music 'Dire Dire Docks'. He first dived into settings but quickly went back to the main menu. 
+
+<br>The tester entered level `De Haven`, and said: "Dammmnnn". Sjors read the entire tutorial as normal and found a few spelling errors. After the tutorial he touched a ship and moved it. while the other ship moved he pressed another ship which the camera panned to to target but the movement system did not target it so the range of the 2nd ship wasn't shown. Sjors had to wait for the first ship to finish.
+He also tapped the water the enemy ship was on instead of the enemy ship itself so he did not realise he had to tap the accual ship first.
+
+<br>
+In level `Booreiland` Sjors encountered a bug the camera went under the map because he tried moving it while the scene was still loading. so he got out of the game and entered the level again but now he encountered that the level was on pause mode automatically. so he paused and un-paused to completely un-pause the level. He didn't encounter any other weird things durring gameplay. 
+
+Positive Feedback:
+* Looks were really nice, he liked level 1 'De Havewn' the most
+* Audio was nice
+
+Negative Feedback:
+* Sjors would have liked to know how many damage you deal and how many damage is left in numbers
+* Sjors also liked to see his attack range.
+
