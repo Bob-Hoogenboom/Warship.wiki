@@ -11,4 +11,3 @@
 
 
 
-Further documentation can be found in our custom [Gitbook](https://bobbymakesgames.gitbook.io/unity-style-guide-and-code-conventions/~/changes/JHSQdPXfNVtOWaDX3vKP/code-naming-conventions)
