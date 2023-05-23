@@ -1,13 +1,13 @@
 # Welcome to the Warship wiki!
 
-* [_Functional-Design_](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-Design)
-* [_Technical-Design_](https://github.com/Bob-Hoogenboom/Warship/wiki/Technical-Design)
-* [_Code-Conventions_](https://github.com/Bob-Hoogenboom/Warship/wiki/Code-Conventions)
-* [_Pipeline Document_](https://github.com/Bob-Hoogenboom/Warship/wiki/PipeLine-Document)
-* [_Gitflow_](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
-* [_Notule_](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
-* [_Agile Planning_](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
-* [_User Test_](https://github.com/Bob-Hoogenboom/Warship/wiki/User-Tests)
+* [_🎲 Functional-Design_](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-Design)
+* [_🛠 Technical-Design_](https://github.com/Bob-Hoogenboom/Warship/wiki/Technical-Design)
+* [_🖥 Code-Conventions_](https://github.com/Bob-Hoogenboom/Warship/wiki/Code-Conventions)
+* [_📜 Pipeline Document_](https://github.com/Bob-Hoogenboom/Warship/wiki/PipeLine-Document)
+* [_🌫 Gitflow_](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
+* [_📝 Notule_](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
+* [_🗓 Agile Planning_](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
+* [_🕹 User Test_](https://github.com/Bob-Hoogenboom/Warship/wiki/User-Tests)
 
 
 
