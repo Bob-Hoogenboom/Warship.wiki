@@ -2,6 +2,14 @@
 
 ## Test: _name_ & _date_ 
 
+When adding a usertest to this page, include the following elements:
+* Name of Person taking test.
+* Name of Tester.
+* Date and time
+* Version of the testing game.
+* Positive Feedback.
+* Negative Feedback.
+
 ### User-Test by Diego<br>
 
 Name tester: Victor <br>
