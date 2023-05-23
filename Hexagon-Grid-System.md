@@ -18,5 +18,10 @@ I found a Tutorial about how to make a hexagon tile movement system. I looked tr
 🟡 After getting all the positions we can instantiate a Tile prefab to hold information about the playing field for easy acces of data of every tile.
 
 
+### Polish
+After the Grid was finally functional with the hexagon Terrain Tool. i could start finishing up. I wanted a cool shader for when the Tiles were selected and when the range of the selected ship was shown.
+so i gave every Tile a path glow shader ,range glow shader and invisibility material. And i tied them together with a GlowManager.
+
+
 
   
