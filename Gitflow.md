@@ -31,9 +31,9 @@ At the end of every sprint we will create a release of our product. This will be
 Releases are made in Github. In order to make a release you open the home page of your repository, on this home page there will be an option to create a release of the current project.
 A developer will never make a release on his own accord. This will always be done with the whole team.
 
-[_<img src = https://user-images.githubusercontent.com/54799111/227902973-924e2103-6d07-4cf6-94b2-954621120603.png width=25% height=auto><br/>_](https://github.com/Bob-Hoogenboom/Warship/releases)
+[_<img src= https://user-images.githubusercontent.com/54799111/227902973-924e2103-6d07-4cf6-94b2-954621120603.png width=25% height=auto><br/>_](https://github.com/Bob-Hoogenboom/Warship/releases)
 
 <p>
 Source:
-<a href="https://bobbymakesgames.gitbook.io/unity-style-guide-and-code-conventions/~/changes/JHSQdPXfNVtOWaDX3vKP/" target="_blank"> USB by Bob Hoogenboom</a>
+<a href="https://bobbymakesgames.gitbook.io/unity-style-guide-and-code-conventions/~/changes/JHSQdPXfNVtOWaDX3vKP/" target="blank"> USB by Bob Hoogenboom</a>
 </p>
