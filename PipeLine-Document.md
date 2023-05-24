@@ -1,20 +1,21 @@
 # Pre-Production
 ## Concept
-First everybody in the team came up with a concept. Then we pitched all our concepts to eachother and voted for the best concept. we tied between 3 concepts. a resource manager game, a turn based tactics game and a semi-free roam game. We talked about the most do-able concept and ended up choosing for the turn based tactics game.
+First we all made our concept ideas on a sheet of paper and spent more than 2 days discussing the concept. From the discussions came 4 ideas that we could vote on. from those we chose 1 and continued working with that.
 
-## Art Style
-We setteled on a semi-realistic and stylized art style. With some inspiration from Bioshock in mind. 
+To define the style we created a style guide and mood board. We also made character, ship and environment sketches. These designs we decided with the whole team which were incorporated into the game.
 
-*Image of mood board*
-
+On a lot of paper and the whiteboard, we confirmed the gameplay design and workflow. This allows us to see every day what the intention is and what to pay attention to.
 
 # Production
 ## Modeling
-Every model is made in Blender. Blender was chosen because it is free and most people already have a lot of experience in Blender. 
+We chose to model in Blender. With texturing, we agreed to do it in Substance Painter.
 
-poly count list*
+For the polycount, we have a baseline to stay around 1000 poly's for larger objects
+and to keep under 1000 poly for smaller objects.
+
+We also export each object as an FBX.
 
 ## Engine
-Unity Engine was chosen because it was the most universal across the team. Only some of us have experience in Unreal Engine so it was slightly considered but ultimately scrapped almost immediately due to lack of knowledge across the team about Unreal Engine.
+We decided to make the project in unity, Because we are all experienced in this engine.
 
-The specific version of Unity is 2021.3.18f1 [LTS] release. we worked with this version before and the newer 2021 LTS version simply doesn't have any significant benefits to this project if any at all. 
+The version we use in unity is: 2021.3.18f1
