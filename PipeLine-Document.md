@@ -22,3 +22,9 @@ The version we use in unity is: 2021.3.18f1
 
 ## Texturing
 It was also agreed to keep the resolution of the textures at 1024 x 1024 for larger objects and 512 x 512 for small objects that are in the background since you are not going to see how high or low the texture quality is in the distance.
+
+## Rigging, animation
+Rigging is done in Blender and animation is also mainly in Blender. For simple animations like a 360 degree turn it can also be animated in Unity.
+
+## Taak verdeling
+We decided to work agile, which means there is not one character artist and one prop artist. Everyone picks up the tasks that have high priority in Trello, of course, we keep in mind what we are good at.
