@@ -61,11 +61,10 @@ The player ships can attack and defeat enemy ships to win.
 Players will select a mission to complete.
 The missions consist of the following games:
 - Eliminate enemies
-- Escort Cargo ships
 
 ### Vehicles
-???
-???
+Fregat
+LCVP
 
 ### Interface
 Through the interface the player can interact with the game.
