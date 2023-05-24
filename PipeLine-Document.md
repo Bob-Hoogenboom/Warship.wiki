@@ -36,4 +36,4 @@ Below is the naming conventions to which we collectively adhere.
 Should be always FBX by default, or if communicated otherwise with a developer/owner.
 |ASSET TYPE|PREFIX|SUFFIX|NOTE|
 |---|---|---|---|
-|Characters|CH_|||
+|Characters|CH_| | |
