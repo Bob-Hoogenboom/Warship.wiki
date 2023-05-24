@@ -1,8 +1,8 @@
 ## Who has what responsibilities?
 We work with several roles within the team:
-* Lead Artist: ~Lucas~ `Noa`
+* Lead Artist: `Noa`
 * Lead Developer: `Bob`
-* Scrum master: ~Noa~ `Wim`
+* Scrum master: `Wim`
 * Notulist: `Diego`
  
 ## Commits
