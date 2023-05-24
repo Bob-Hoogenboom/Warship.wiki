@@ -16,8 +16,8 @@
 * [_🔊 Audio_](https://github.com/Bob-Hoogenboom/Warship/wiki/Audio)
 
 
-_KernTaken: [KonMarine 2023](https://github.com/Bob-Hoogenboom/Warship/wiki/Feitelijke-Opdracht-KonMarine-2023)_
-_Source: [USB by Bob Hoogenboom](https://bobbymakesgames.gitbook.io/unity-style-guide-and-code-conventions/~/changes/JHSQdPXfNVtOWaDX3vKP/)_
 
+<br> _KernTaken: [KonMarine 2023](https://github.com/Bob-Hoogenboom/Warship/wiki/Feitelijke-Opdracht-KonMarine-2023)_ </br>
+<br> _Source: [USB by Bob Hoogenboom](https://bobbymakesgames.gitbook.io/unity-style-guide-and-code-conventions/~/changes/JHSQdPXfNVtOWaDX3vKP/)_ </br>
 
 
