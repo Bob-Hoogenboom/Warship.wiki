@@ -4,21 +4,21 @@
 
 ## **Design**
 * [Game Concept](https://github.com/Bob-Hoogenboom/Warship/wiki/Game-Concept)
-* [Functional Design](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-Design)
-* [Technical Design](https://github.com/Bob-Hoogenboom/Warship/wiki/Technical-Design)
+* [_🎲 Functional Design_](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-Design)
+* [_🛠 Technical Design_](https://github.com/Bob-Hoogenboom/Warship/wiki/Technical-Design)
 
 ## **Project details**
-* [Gitflow](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
-* [Notulen](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
-* [Code Conventions](https://github.com/Bob-Hoogenboom/Warship/wiki/Code-Conventions)
-* [Agile Planning](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
-* [PipeLine](https://github.com/Bob-Hoogenboom/Warship/wiki/PipeLine-Document)
-* [User Tests](https://github.com/Bob-Hoogenboom/Warship/wiki/User-Tests)
+* [_🌫 Gitflow_](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
+* [_📝 Notule_](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
+* [_🖥 Code Conventions_](https://github.com/Bob-Hoogenboom/Warship/wiki/Code-Conventions)
+* [_🗓 Agile Planning_](https://github.com/Bob-Hoogenboom/Warship/wiki/Agile-Planning)
+* [_📜 Pipeline_](https://github.com/Bob-Hoogenboom/Warship/wiki/PipeLine-Document)
+* [_🕹 User Test_](https://github.com/Bob-Hoogenboom/Warship/wiki/User-Tests)
 
 ## **Dev Documentation**
-* [HexagonGridSystem](https://github.com/Bob-Hoogenboom/Warship/wiki/Hexagon-Grid-System)
-* [User Interface](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-UI)
-* [Audio](https://github.com/Bob-Hoogenboom/Warship/wiki/Audio)
+* [_🕸 Hexagon Grid System_](https://github.com/Bob-Hoogenboom/Warship/wiki/Hexagon-Grid-System)
+* [_💻 User Interface_](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-UI)
+* [_🔊 Audio_](https://github.com/Bob-Hoogenboom/Warship/wiki/Audio)
 * [Ally Information](https://github.com/Bob-Hoogenboom/Warship/wiki/Ally-Information)
 * [Turn Manager](https://github.com/Bob-Hoogenboom/Warship/wiki/Turn-Manager)
 
