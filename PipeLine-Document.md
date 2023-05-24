@@ -19,3 +19,6 @@ We also export each object as an FBX.
 We decided to make the project in unity, Because we are all experienced in this engine.
 
 The version we use in unity is: 2021.3.18f1
+
+## Texturing
+It was also agreed to keep the resolution of the textures at 1024 x 1024 for larger objects and 512 x 512 for small objects that are in the background since you are not going to see how high or low the texture quality is in the distance.
