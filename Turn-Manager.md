@@ -1,24 +1,30 @@
 # Turn Manager
 
-The `TurnManager` is a script which is used to separate the player and enemy actions in different turns. This is done by first looping through the children of the `enemyFleet` and then calling the `enemy` script function `StateCheck()` which allows the enemy to do their turn. Then we loop through the children of the `playerFleet` and then we set the `ShipMoved` in `Ship.cs` to false so that the player can move their ships again.
+The `TurnManager` is a script which is used to separate the player and enemy actions in different turns. This is done by first telling the player that thier turn has ended. Then through a `EndMovement()` function we make it impossible for the remaining player ships to move. Then we loop through the children of the `enemyFleet` and call the `enemy` script function `StateCheck()` which allows the enemy to figure out which action they need to take. Then we finish up by calling `EndMovement()` again to make it possible again for the player to move
 
 ```cs
-public void EndTurn()
+private IEnumerator EndTurn()
 {
-    // Activate the enemy turn
-    Debug.Log("Enemy turn");
-    
+    _currentTurn = enemyTurnNotification;
+    StartCoroutine(TurnCoroutine(_currentTurn));
+    beginEnemyTurn = true;
+    EndMovement();
+    yield return new WaitForSeconds(turnTimer);
     for (int i = 0; i < enemyFleet.transform.childCount; i++)
     {
-        enemyFleet.transform.GetChild(i).GetComponent<Enemy>().StateCheck();
-    } 
-    
-    // Reset the player Actions
-    Debug.Log("Player turn");
-    
-    for (int i = 0; i < playerFleet.transform.childCount; i++)
-    {
-        playerFleet.transform.GetChild(i).GetComponent<Ship>().shipMoved = false;
+        Transform enemyChild = enemyFleet.transform.GetChild(i);
+        
+        enemyChild.GetComponent<Enemy>().StateCheck();
     }
+    
+    _currentTurn = playerTurnNotification;
+    yield return new WaitForSeconds(1.5f);
+    StartCoroutine(TurnCoroutine(_currentTurn));
+    endTurnButton.enabled = true;
+    beginEnemyTurn = false;
+
+    EndMovement();
+    
+    PlayersLeftInScene();
 }
 ```
