@@ -43,3 +43,32 @@ Should be always FBX by default, or if communicated otherwise with a developer/o
 |Skeletal Mesh|SK_|||
 |Skeleton|SKEL_|||
 |Rig|RIG_|||
+
+|ASSET TYPE|PREFIX|SUFFIX|NOTE|
+|---|---|---|---|
+|Animation Clip|A_|||
+|Animation Controller|AC_|||
+|Avatar Mask|AM_|||
+|Morph Target|MT_|||
+
+|ASSET TYPE|PREFIX|SUFFIX|NOTE|
+|---|---|---|---|
+|Material|M_|||
+|Material Instance|MI_|||
+|Physics Material|PM_|||
+
+|ASSET TYPE|PREFIX|SUFFIX|NOTE|
+|---|---|---|---|
+|Textures|T_|||
+|Texture (Diffuse/Albedo/Base/Colour)|T_|_D||
+|Texture (Normal)|T_|_N||
+|Texture (Roughness)|T_|_R||
+|Texture (Alpha/Opacity)|T_|_A||
+|Texture (Ambient Occlusion|T_|_AO||
+|Texture (Height Map)|T_|_HM||
+|Texture (Emissive)|T_|_E||
+|Texture (Mask)|T_|_M||
+|Texture (Specular)|T_|_S|**|
+|Texture (Packed)|T_|||
+|Texture Cube|TC_|**||
+|Media||||
