@@ -28,3 +28,12 @@ Rigging is done in Blender and animation is also mainly in Blender. For simple a
 
 ## Taak verdeling
 We decided to work agile, which means there is not one character artist and one prop artist. Everyone picks up the tasks that have high priority in Trello, of course, we keep in mind what we are good at.
+
+# Files
+## Naming conventions
+Below is the naming conventions to which we collectively adhere.
+
+Should be always FBX by default, or if communicated otherwise with a developer/owner.
+|ASSET TYPE|PREFIX|SUFFIX|NOTE|
+|---|---|---|---|
+|Characters|CH_|||
