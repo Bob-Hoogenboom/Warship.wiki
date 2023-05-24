@@ -30,9 +30,9 @@ Product owner:
 
 Team
 - Artists
-> - Noa Doorenspleet (Scrum master)
+> - Noa Doorenspleet
 > - Faye den Hartog
-> - Wim Op 't Land
+> - Wim Op 't Land (Scrum master)
 > - Lucas de Kuyper
 - Developers
 > - Diego Ramón Schluter (Note taker)
