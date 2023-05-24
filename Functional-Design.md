@@ -63,7 +63,8 @@ The missions consist of the following games:
 - Eliminate enemies
 
 ### Vehicles
-Fregat
+Frigate
+
 LCVP
 
 ### Interface
