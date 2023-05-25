@@ -276,3 +276,9 @@ These small functions saves the updated values into the scriptable object, this 
     }
 }
 ```
+<br>
+## Ambient Sound
+
+Within the game, ambient sound will be played from time to time.  This is done in the `AmbientSoundController`
+
+### Code
