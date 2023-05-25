@@ -51,4 +51,42 @@ public void ShowRange(Ship selectedShip, HexGrid hexGrid)
 }
 ```
 
-## Player 
+## Player Movement
+When the ship has been selected and the area is shown where the player can move the player can select a tile. If the player selects a tile we run the `HandleTerrainSelected()` in `ShipManager.cs` Where we check if that tile is in range if it isn't we unselect the player if it is selected we run the `HandleTargetHexSelected()`
+
+```cs
+public void HandleTerrainSelected(GameObject hexGameObject)
+{
+    if (SelectedPlayerShip == null || !PlayersTurn) return;
+
+    HexData selectedHex = hexGameObject.GetComponent<HexData>();
+
+    if (HandelHexOutOfRange(selectedHex.Grid) || HandleSelectedHexIsShipHex(selectedHex.Grid)) return;
+
+    HandleTargetHexSelected(selectedHex);
+}
+```
+
+```cs
+private void HandleTargetHexSelected(HexData selectedHex)
+{
+    if (_previouslySelectedHex == null || _previouslySelectedHex != selectedHex)
+    {
+        _previouslySelectedHex = selectedHex;
+        movementScript.ShowPath(selectedHex.Grid, hexGridScript);
+        return;
+    }
+
+    SelectedPlayerShip.shipTurn = true;
+    movementScript.MoveShip(SelectedPlayerShip,hexGridScript); 
+    PlayersTurn = false;
+    SelectedPlayerShip.MovementFinished += ResetTurn;
+    ClearOldSelection();
+
+    for (int i = 0; i < playerFleet.childCount; i++)
+    {
+        if (playerFleet.GetChild(i).GetComponent<Ship>().shipTurn == false) return;
+    }
+    turnManager.InvokeEndTurn();
+}
+```
