@@ -4,6 +4,23 @@ We track our daily stand ups and stand down in a different document in order to 
 [Google Spreadsheet](https://docs.google.com/spreadsheets/d/17Ux4_LDyVMSZjwq9nvoQz6_scPjax5NsyuqiOkH_ydM/edit#gid=0)
 
 ## Sprint Retrospectives
+
+### Sprint 1 Retrospective
+
+### Sprint 2 Retrospective
+
+**Wat ging er goed?**
+
+**Wat ging er goed?**
+
+> **Conclusie:**<br>
+> Er is een mooi product opgeleverd door het hele team! De presentatie was duidelijk met genoeg informatie voor de klant, die zeer tevreden wat met het huidige project. Het werktempo lag hoog en wij hebben veel to-do’s af kunnen krijgen binnen de tweede sprint.
+> Binnen het team moet er meer gecommuniceerd worden; dit kan in een vorm van vragen om hulp of eventuele feedback vragen. Onderling moeten wij ook minder bang zijn om werk te showcasen, laat jouw werk ziet in een render of vraag mensen om even te komen kijken hoe jouw werk op dan uit ziet.
+
+‌
+
+Verder, het team heeft hard gewerkt en een mooi product opgeleverd. Op naar sprint 3!
+
 ## Sprint Review
 
 ### Sprint 1 Review :
