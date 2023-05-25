@@ -4,12 +4,12 @@ This system is the basis for our core game mechanics. We decided on a hexagon gr
 ### 📂Hex Tile Map
 After deciding on the Hexagon grid style we began doing research on how to achieve the best looking result in Unity 3D. We found a tool from 2017 that generates Hexagon shapes from standard materials. after importing the tool in Unity 2021 it almost worked immediately after fixing some small issues. Its easy to use because its structured like the Unity Terrain Tool.
 
-<img alt= "HexTileMap.png" src= https://github.com/Bob-Hoogenboom/Warship/assets/55579218/1fb80b8b-3e7a-46d9-beb2-90ca6f5f2c9b width = 75%>
+<img alt= "HexTileMap.png" src= https://github.com/Bob-Hoogenboom/Warship/assets/55579218/3b153166-7cb8-4b4b-83c6-a8018357d383 width = 75%>
 
 ### 📁Hexagon Grid
 I found a Tutorial about how to make a hexagon tile movement system. I looked trough the tutorial and tied it to the already existing Hexagon Tile terrain tool. 
 
-<img alt= "HexTileMap.png" src= https://github.com/Bob-Hoogenboom/Warship/assets/55579218/6c8f4429-f459-45a7-98f8-e17cf3486d7d width = 90%>
+<img alt= "HexTileMap.png" src= https://github.com/Bob-Hoogenboom/Warship/assets/55579218/ab690e81-abfc-43b8-b432-bc134ed16412 width = 90%>
 
 🔴 The terrain tool holds a few pieces of data, like the material of each Hexagon Tile. We can check which Tile has a specific material and put them in an array for later.
 
@@ -19,8 +19,10 @@ I found a Tutorial about how to make a hexagon tile movement system. I looked tr
 
 
 ### 📂Polish
-After the Grid was finally functional with the hexagon Terrain Tool. i could start finishing up. I wanted a cool shader for when the Tiles were selected and when the range of the selected ship was shown.
+After the Grid was finally completely functional with the hexagon Terrain Tool. i could start finishing up. I wanted a cool shader for when the Tiles were selected and when the range of the selected ship was shown.
 so i gave every Tile a path glow shader ,range glow shader and invisibility material. And i tied them together with a GlowManager.
+
+<img alt= "HexTileMap.png" src= https://github.com/Bob-Hoogenboom/Warship/assets/55579218/f38c73cb-0ded-4353-95c4-d55b00c068a6 width = 90%>
 
 
 
