@@ -65,6 +65,9 @@ public void StateCheck()
 }
 ```
 ## Universal part
+
+When either the enemy or the player deal damage the last code execute will be `TakeDamage()` in `Ship.cs`. this will remove the value from the healthbar and then check wheter the healthbar is less than 0. If it is we run code to make the ship sink, turn off the healthbar and tell the ship it is dead so the player cannot interact with it anymore and the enemies cannot fire on it anymore.
+
 ```cs
 public void TakeDamage(int damageTaken)
 {
