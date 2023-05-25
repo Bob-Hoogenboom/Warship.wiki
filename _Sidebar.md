@@ -24,3 +24,4 @@
 * [_🗡️ Attack system_](https://github.com/Bob-Hoogenboom/Warship/wiki/Attack-system)
 * [_💥 VFX Usage_](https://github.com/Bob-Hoogenboom/Warship/wiki/VFX-Usage)
 * [_⛵ Movement_](https://github.com/Bob-Hoogenboom/Warship/wiki/Movement)
+* [_🎥 Camera Movement_](https://github.com/Bob-Hoogenboom/Warship/wiki/Camera-Movement)
