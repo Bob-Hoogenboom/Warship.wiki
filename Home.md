@@ -5,7 +5,7 @@
 * [_🎲 Functional Design_](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-Design)
 * [_🛠 Technical Design_](https://github.com/Bob-Hoogenboom/Warship/wiki/Technical-Design)
 
-### General Documentation
+### Project Documentation
 * [_🌫 Gitflow_](https://github.com/Bob-Hoogenboom/Warship/wiki/Gitflow)
 * [_📝 Notule_](https://github.com/Bob-Hoogenboom/Warship/wiki/Notule)
 * [_🖥 Code Conventions_](https://github.com/Bob-Hoogenboom/Warship/wiki/Code-Conventions)
