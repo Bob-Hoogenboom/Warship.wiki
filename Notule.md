@@ -8,40 +8,40 @@ We track our daily stand ups and stand down in a different document in order to 
 ### Sprint 1 Retrospective
 
 > **Wat ging er goed?**<br>
-> * Robin:
-> * Bob: 
-> * Diego: 
-> * Wim: 
-> * Lucas: 
-> * Noa: 
-> * Faye: 
+> * Robin: Het concept van het spel snel vastzetten.
+> * Bob: Concept bedenken goed is verlopen.
+> * Diego: Opbouw van het project was goed en de opzet van het project was best goed gedaan?
+> * Wim: Snel een concept, das top.
+> * Lucas: Overleg en communicatie.
+> * Noa: Goed hebben besproken wat we nu wilde doen dus ons concept is ook sterker deze keer.
+> * Faye: Concept vaststellen.
 
 > **Waar ben je trots op?**<br>
-> * Robin:
-> * Bob: 
-> * Diego: 
-> * Wim: 
-> * Lucas: 
-> * Noa: 
-> * Faye: 
+> * Robin: De documentatie.
+> * Bob: Samenwerking ging hartstikke goed vooral met thuiswerken.
+> * Diego: Samenwerking, trots op een betere samenwerking en communicatie technisch en conceptueel.
+> * Wim: Trots dat alles goed is besproken en niet met de best first thing gegaan zijn. niet impulsief, goed critisch doordenken.
+> * Lucas: Trots op de progressie die is gemaakt ten opzichte van het vorige project, beter start.
+> * Noa: Trots dat de github nu echt goed ging. blij met de communicatie.
+> * Faye: Schip schetsen en de UI.
 
 > **Wat ging er minder goed?**<br>
-> * Robin:
-> * Bob: 
-> * Diego: 
-> * Wim: 
-> * Lucas: 
-> * Noa: 
-> * Faye: 
+> * Robin: Het inplannen van taken aan mijn kant.
+> * Bob: Concept ging goed, MAAR het uitpluizen van To-Do's en Userstories mocht zeker beter.
+> * Diego: Concentratie, snel afgeleid.
+> * Wim: Motorboot model opnieuw begonnen.
+> * Lucas: Stand-up tijd mag iets vaster. echt 09:15 met maximaal 5 minuten uitloop.
+> * Noa: Prestatie als scrum master mocht beter. De To-Do's even goed gezamelijk doornemen en niet individueel als scrum master.
+> * Faye: Het heeft weer een beetje een chaotische start gehad.
 
 > **Wat kon er beter?**<br>
-> * Robin:
-> * Bob: 
-> * Diego: 
-> * Wim: 
-> * Lucas: 
-> * Noa: 
-> * Faye: 
+> * Robin: Het plannen van hoe lang iets duurt aan mijn kant.
+> * Bob: Betere trello To-Do's bijhouden en de planning waarborgen.
+> * Diego: Meer de notule bijhouden. vergat het zelf ook. heeft iedereen het ingevuld? zet iedereen iets in discord? etc.
+> * Wim: Meer art-taken maken in vergelijking met afgelopen sprint.
+> * Lucas: Excel sheet met stand-ups beter bijhouden.
+> * Noa: To-Do's maken en betere planning bijhouden en onderhouden als scru master. is iedreen bezig met zijn/haar taak en heeft iedereen er 1 gepakt?
+> * Faye: Sneller overstappen op communicatie. i.p.v zelf te lang blijven hangen op dingen.
 
 > **Conclusie:**<br>
 
