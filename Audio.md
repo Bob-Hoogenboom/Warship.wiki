@@ -310,4 +310,11 @@ public class AmbientSoundsManager : MonoBehaviour
 
 ## Visual Sheet
 
+### Audio Manager
 <img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/52960db2-0456-400c-aec5-30378275f40a" width=65% height=auto>
+
+<br>
+
+### Audio Mixer
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/365d00b8-51ea-40d7-9053-d7a569a9861d" width=45% height=auto>
+
