@@ -58,10 +58,7 @@ using UnityEngine.UI;
 [RequireComponent(typeof(Slider))]
 public class AudioSliders : MonoBehaviour
 {
-    private Slider slider
-    {
-        get { return GetComponent<Slider>(); }
-    }
+    private Slider _slider => GetComponent<Slider>();
 
     [Tooltip("This is the name of the exposed parameter")] 
     [SerializeField] private string volumeName;
@@ -71,22 +68,22 @@ public class AudioSliders : MonoBehaviour
     private void Start()
     {
         ResetSliderValue();
-        slider.onValueChanged.AddListener(delegate
+        _slider.onValueChanged.AddListener(delegate
         {
-            UpdateValueOnChange(slider.value);
+            UpdateValueOnChange(_slider.value);
         });
     }
 ```
 
 In-game we actually want to save the news changed values to the scriptable object, so with this small function we update the given values to the profile and keep it there until the player changes the values once again.
 ```cs
-    public void UpdateValueOnChange(float value)
+        private void UpdateValueOnChange(float value)
     {
         if (volumeLabel == null) return;
-            volumeLabel.text = Mathf.Round(value * 100.0f) + "%";
+        volumeLabel.text = Mathf.Round(value * 100.0f) + "%";
 
         if (!Settings.profile) return;
-            Settings.profile.SetAudioLevels(volumeName, value);
+        Settings.profile.SetAudioLevels(volumeName, value);
     }
 ```
 
@@ -165,33 +162,34 @@ This function makes sure every audio level is changed indiviually from the other
     {
         float volume = 1f;
 
-        if (!audioMixer)
+        if (!Mixer)
         {
             return volume;
         }
         
-        for (int i = 0; i < volumeControl.Length; i++)
+        foreach (Volume volumeControl in VolumeControl)
         {
-            if (volumeControl[i].AudioName == name)
+            if (volumeControl.AudioName != name) continue;
+            
+            if (_saveInPlayerPref)
             {
-                if (SaveInPlayerPref)
+                if (PlayerPrefs.HasKey(_prefPrefix + volumeControl.AudioName))
                 {
-                    if (PlayerPrefs.HasKey(PrefPrefix + volumeControl[i].AudioName))
-                    {
-                        volumeControl[i].AudioVolume = PlayerPrefs.GetFloat(PrefPrefix + volumeControl[i].AudioName);
-                    }
+                    volumeControl.AudioVolume = PlayerPrefs.GetFloat(_prefPrefix + volumeControl.AudioName);
                 }
-                //resets the audio volume
-                volumeControl[i].TempVolume = volumeControl[i].AudioVolume;
-
-                //sets the mixer to match the volume
-                if (audioMixer)
-                {
-                    audioMixer.SetFloat(volumeControl[i].AudioName, Mathf.Log(volumeControl[i].AudioVolume) * 20f);
-                }
-                volume = volumeControl[i].AudioVolume;
-                break;
             }
+            //resets the audio volume
+            volumeControl.TempVolume = volumeControl.AudioVolume;
+
+            //sets the mixer to match the volume
+            if (Mixer)
+            {
+ 
+                Mixer.SetFloat(volumeControl.AudioName, Mathf.Log(volumeControl.AudioVolume) * 20f);
+
+            }
+            volume = volumeControl.AudioVolume;
+            break;
         }
         return volume;
     }
@@ -205,23 +203,23 @@ This small function makes sure that the player changed values are actually appli
     /// </summary>
     public void GetAudioLevels()
     {
-        if (audioMixer)
-        {
-            for (int i = 0; i < volumeControl.Length; i++)
-            {
-                if (SaveInPlayerPref)
-                {
-                    if (PlayerPrefs.HasKey(PrefPrefix + volumeControl[i].AudioName))
-                    {
-                        volumeControl[i].AudioVolume = PlayerPrefs.GetFloat(PrefPrefix + volumeControl[i].AudioName);
-                    }
-                }
-                //resets the audio volume
-                volumeControl[i].TempVolume = volumeControl[i].AudioVolume;
+        if (!Mixer) return;
 
-                //sets the mixer to match the volume
-                audioMixer.SetFloat(volumeControl[i].AudioName, Mathf.Log(volumeControl[i].AudioVolume) * 20f);
+        foreach (Volume volumeControl in VolumeControl)
+        {
+            if (_saveInPlayerPref)
+            {
+                if (PlayerPrefs.HasKey(_prefPrefix + volumeControl.AudioName))
+                {
+                    volumeControl.AudioVolume = PlayerPrefs.GetFloat(_prefPrefix + volumeControl.AudioName);
+                }
             }
+            
+            //resets the audio volume
+            volumeControl.TempVolume = volumeControl.AudioVolume;
+
+            //sets the mixer to match the volume
+            Mixer.SetFloat(volumeControl.AudioName, Mathf.Log(volumeControl.AudioVolume) * 20f);
         }
     }
 ```
@@ -236,17 +234,15 @@ These small functions saves the updated values into the scriptable object, this 
     /// <param name="volume"></param>
     public void SetAudioLevels(string name, float volume)
     {
-        if (audioMixer)
+        if (!Mixer) return;
+        foreach (Volume volumeControl in VolumeControl)
         {
-            for (int i = 0; i < volumeControl.Length; i++)
-            {
-                if (volumeControl[i].AudioName == name)
-                {
-                    audioMixer.SetFloat(volumeControl[i].AudioName, Mathf.Log(volume) * 20f);
-                    volumeControl[i].TempVolume = volume;
-                    break;
-                }
-            }
+            if (volumeControl.AudioName != name) continue;
+            
+            if (volume == 0) volume = 0.1f;
+            Mixer.SetFloat(volumeControl.AudioName, Mathf.Log(volume) * 20f);
+            volumeControl.TempVolume = volume;
+            break;
         }
     }
 ```
@@ -259,26 +255,59 @@ These small functions saves the updated values into the scriptable object, this 
     /// </summary>
     public void SaveAudioLevels()
     {
-        if (audioMixer)
+        if (!Mixer) return;
+
+        foreach (Volume volumeControl in VolumeControl)
         {
-            float volume = 0f;
-            for (int i = 0; i < volumeControl.Length; i++)
+            float volume = volumeControl.TempVolume;
+            if (_saveInPlayerPref)
             {
-                volume = volumeControl[i].TempVolume;
-                if (SaveInPlayerPref)
-                {
-                    PlayerPrefs.SetFloat(PrefPrefix + volumeControl[i].AudioName, volume);
-                }
-                audioMixer.SetFloat(volumeControl[i].AudioName, Mathf.Log(volume) * 20f);
-                volumeControl[i].AudioVolume = volume;
+                PlayerPrefs.SetFloat(_prefPrefix + volumeControl.AudioName, volume);
             }
+            Mixer.SetFloat(volumeControl.AudioName, Mathf.Log(volume) * 20f);
+            volumeControl.AudioVolume = volume;
         }
+    }
+```
+<br>
+
+## Ambient Sound
+
+Within the game, ambient sound will be played from time to time.  This is done in the `AmbientSoundController`.  Within this controller you can assign all the ambient sounds you prefer in-game in a list.
+
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/afbc8393-8816-421f-a984-b0ec5062605f" width=65% height=auto>
+<br>
+
+Within the editor you will only need to assign the sound clips you ant, and the audiolistener (WHich is usually the Main Camera). Everything else is already preset, but if you want to change the timer itself with the `_audioInterval` which is now set to 25.
+
+### Code
+
+```cs
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class AmbientSoundsManager : MonoBehaviour
+{
+    [SerializeField] private AudioClip[] audioClips;
+    [SerializeField] private AudioListener audioListener;
+    private float _audioInterval = 25;
+    private AudioSource _audioSource;
+    // Start is called before the first frame update
+    private void Awake()
+    {
+        _audioSource = gameObject.GetComponent<AudioSource>();
+    }
+ 
+    // Update is called once per frame
+    private void Update()
+    {
+        _audioInterval -= Time.deltaTime;
+        
+            if (_audioInterval > 0) return;
+        _audioSource.clip = audioClips[Random.Range(0, audioClips.Length)];
+        _audioSource.Play();
+        _audioInterval = 25;
     }
 }
 ```
-<br>
-## Ambient Sound
-
-Within the game, ambient sound will be played from time to time.  This is done in the `AmbientSoundController`
-
-### Code
