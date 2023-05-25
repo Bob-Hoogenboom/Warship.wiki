@@ -19,6 +19,6 @@
 * [_🕸 Hexagon Grid System_](https://github.com/Bob-Hoogenboom/Warship/wiki/Hexagon-Grid-System)
 * [_💻 User Interface_](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-UI)
 * [_🔊 Audio_](https://github.com/Bob-Hoogenboom/Warship/wiki/Audio)
-* [Ally Information](https://github.com/Bob-Hoogenboom/Warship/wiki/Ally-Information)
-* [Turn Manager](https://github.com/Bob-Hoogenboom/Warship/wiki/Turn-Manager)
+* [_ℹ️  Ally Information_](https://github.com/Bob-Hoogenboom/Warship/wiki/Ally-Information)
+* [_🔄 Turn Manager_](https://github.com/Bob-Hoogenboom/Warship/wiki/Turn-Manager)
 * [Player Attack](https://github.com/Bob-Hoogenboom/Warship/wiki/Player-attack)
