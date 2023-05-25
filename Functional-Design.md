@@ -70,8 +70,8 @@ LCVP
 ### Interface
 Through the interface the player can interact with the game.
 
-![Flowchart of main menu](https://cdn.discordapp.com/attachments/827218532826611722/1100685916143628299/MainMenu.drawio_1.png)
-![Flow chart of options](https://cdn.discordapp.com/attachments/827218532826611722/1100685915841630208/OptionsMenu.drawio.png)
+![Flowchart of main menu](https://media.discordapp.net/attachments/827218532826611722/1111236178151211079/KgrKbXgeNMnNUXJBwJWCERomsPzCmVcoca1ojKdQCA7Atz1ZCe5p4TFmWaIo1oM01M1MgwEIACByAmINE2fxolhqhgdgUKMcwBkrHoAIxdCEg1jR9GCeG2aW0uBYCEIBAegREm6ZL48Qw0yt2MoIABCDQlYB403RhnBhm17LieghAAAJpEkjCNG0aJ4aZZqGTFQQgAAEbBJIxTRvGiWHaKKnAffCmSWABGB4CaRNIyjS7GCeGmXahkx0EIAABGwSSM802xtnNMNna2ChEoAABCAggUCSptnEOLsZpgSJiRECEIAABNoRWLgpStY06xgnhtmujLgKAqkQ4JwoFSX95ZG0aQ4zTgzTX5ExEgQgAIFUCCRvmv2ME8NMpXwTzIOtT4KiklJKBPybZqBFwRjl5OSkmpqaUmfPnlXr169PSUtygQAEIAABxwT8m6bjhIZ1r43z8OHDanx8HMMMqANDQwACEJBK4P8AoCpYposBU9MAAAAASUVORK5CYII.png?width=691&height=631)
+![Flow chart of options](https://media.discordapp.net/attachments/827218532826611722/1111242348131799050/P3OwwOLVpYSaAAAAAElFTkSuQmCC.png?width=703&height=703)
 
 ---
 
