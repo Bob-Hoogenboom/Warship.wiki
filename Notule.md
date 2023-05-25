@@ -185,6 +185,9 @@ Sprint Review 2:<br/>
 https://docs.google.com/presentation/d/1asywZUGVFPOpWlGa40N8pxyK9cXS7lSr/edit#slide=id.g2390d73f15a_0_0
 
 Sprint Review 3:<br/>
+https://docs.google.com/presentation/d/1eDwwSk1WMHw_E37LGj8fIbzM-esEZ-xw/edit#slide=id.p1
+<br>
+
 ## Sprint planning
 
 ### Sprint 1
@@ -214,12 +217,21 @@ Sprint Review 3:<br/>
 ### Sprint 3
 
 > Week 1
+* Google Drive update
+* Bug reports afmaken
+* Versie 1.1
 
 ***
 > Week 2
+* Particle effects
+* Props environment afmaken
+* Versie 1.2
 
 ***
 > Week 3
+* Polishen van product
+* Documentatie
+* Shippable Demo
 
 ***
 ## Sprint refinements
