@@ -307,3 +307,7 @@ public class AmbientSoundsManager : MonoBehaviour
     }
 }
 ```
+
+## Visual Sheet
+
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/52960db2-0456-400c-aec5-30378275f40a" width=65% height=auto>
