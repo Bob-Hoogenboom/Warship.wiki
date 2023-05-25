@@ -52,7 +52,7 @@ public void ShowRange(Ship selectedShip, HexGrid hexGrid)
 ```
 
 ## Player Movement
-When the ship has been selected and the area is shown where the player can move the player can select a tile. If the player selects a tile we run the `HandleTerrainSelected()` in `ShipManager.cs` Where we check if that tile is in range if it isn't we unselect the player if it is selected we run the `HandleTargetHexSelected()`
+When the ship has been selected and the area is shown where the player can move the player can select a tile. If the player selects a tile we run the `HandleTerrainSelected()` in `ShipManager.cs` Where we check if that tile is in range if it isn't we unselect the player if it is selected we run the `HandleTargetHexSelected()`. 
 
 ```cs
 public void HandleTerrainSelected(GameObject hexGameObject)
