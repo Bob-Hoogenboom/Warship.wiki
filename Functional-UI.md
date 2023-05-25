@@ -100,6 +100,9 @@ To actually apply this new chosen resolution, we also made a small function call
         Screen.SetResolution(resolution.width, resolution.height, true);
     }
 ```
+<br>
+
+In order to use this function, make sure you call it in the dropdown menu in your User Interface element, in the OnValueChanged(int32). Make sure to select the `Dynamic Int` called `SetResolution`.
 <br/>
 
 ## Screen Size Controller
@@ -111,6 +114,7 @@ By creating the script `ScreenSizeController` we give the player the option to p
 
 All three of these options are all handled by the `ScreenSizeController` script and then used in the MenuManager object in the editor.
 In order to keep the code simple for these three options, we made use of a switch case. Before we call the switch case, we made sure that the game always start on full screen to give the player the best gaming experience.
+<br>
 ```cs
     [SerializeField] private TMP_Dropdown Dropdown;
     private int _screenMode;
@@ -140,3 +144,6 @@ In order to keep the code simple for these three options, we made use of a switc
         }
     }
 ```
+<br>
+
+Like the `Resolution Controller`, in order to use this function, make sure you call it in the dropdown menu in your User Interface element, in the OnValueChanged(int32).
