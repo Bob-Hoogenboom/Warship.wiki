@@ -7,19 +7,127 @@ We track our daily stand ups and stand down in a different document in order to 
 
 ### Sprint 1 Retrospective
 
+> **Wat ging er goed?**<br>
+> * Robin:
+> * Bob: 
+> * Diego: 
+> * Wim: 
+> * Lucas: 
+> * Noa: 
+> * Faye: 
+
+> **Waar ben je trots op?**<br>
+> * Robin:
+> * Bob: 
+> * Diego: 
+> * Wim: 
+> * Lucas: 
+> * Noa: 
+> * Faye: 
+
+> **Wat ging er minder goed?**<br>
+> * Robin:
+> * Bob: 
+> * Diego: 
+> * Wim: 
+> * Lucas: 
+> * Noa: 
+> * Faye: 
+
+> **Wat kon er beter?**<br>
+> * Robin:
+> * Bob: 
+> * Diego: 
+> * Wim: 
+> * Lucas: 
+> * Noa: 
+> * Faye: 
+
+> **Conclusie:**<br>
+
+
 ### Sprint 2 Retrospective
 
-**Wat ging er goed?**
+> **Wat ging er goed?**<br>
+> * Robin: Werktempo ging lekker vlot.
+> * Bob: Goed werktempo, goede presentatie en een leuk Sprint 2 product.
+> * Diego: Goed werktempo, veel afgekregen en goede presentatie. En een versie release!
+> * Wim: FANTASTISCH werk tempo. We hebben heel veel af kunnen krijgen in de tijd en het spel ziet er nu al sick af uit.
+> * Lucas: Het snel oppakken van nieuwe taken.
+> * Noa: *Ziek*
+> * Faye: Hoog werktempo.
 
-**Wat ging er goed?**
+> **Waar ben je trots op?**<br>
+> * Robin: Bob.
+> * Bob: Ik ben trots op mijn code, en op Diego <3.
+> * Diego: Release versie 1! En de huidige game is wat wij allemaal wel als idee hadden. En bob.
+> * Wim: De staat van onze huidige game en onze based presentatie, hoe blij de marine people ermee waren .
+> * Lucas: De modellen die zijn afgekomen voor de sprintreview ✨.
+> * Noa: *Ziek*
+> * Faye: dat we best dichtbij komen bij ons concept en de workflow
+
+> **Wat ging er minder goed?**<br>
+> * Robin: Persoonlijk: mijn mental was heel erg slecht en moet verbeterd worden.
+> * Bob: Paar onduidelijkheden binnen het team.
+> * Diego: Communicatie ging wat minder.
+> * Wim: Onduidelijkheden binnen de team (is gelukkig al opgelost tho :D).
+> * Lucas: Communicatie vanuit mij, akkoord krijgen voor bepaalde beslissingen.
+> * Noa: *Ziek*
+> * Faye: Ik ben mogelijk een paar keer mijn geduld verloren.
+
+> **Wat kon er beter?**<br>
+> * Robin: Documentatie kan beter bij gehouden worden en persoonlijk beter geschreven.
+> * Bob: Beter overleggen over wat je gaat maken en waar e aan gaat merken. dus stand-ups moeten echt duidelijker en ook in je eigen tijd moet je gewoon aangeven wat je gaat doen al is het maar een kort bericht in discord.
+> * Diego: Meer updates geven en meer onderling communiceren.
+> * Wim: Beter overleggen over wat je gaat maken.
+> * Lucas: Vragen stellen voor het beginnen van dingen maken.
+> * Noa: *Ziek*
+> * Faye: Nog ietsjes de communicatie aanpakken over het totaal plaatje. en waar we nou staan in het project met z’n alle.
 
 > **Conclusie:**<br>
 > Er is een mooi product opgeleverd door het hele team! De presentatie was duidelijk met genoeg informatie voor de klant, die zeer tevreden wat met het huidige project. Het werktempo lag hoog en wij hebben veel to-do’s af kunnen krijgen binnen de tweede sprint.
 > Binnen het team moet er meer gecommuniceerd worden; dit kan in een vorm van vragen om hulp of eventuele feedback vragen. Onderling moeten wij ook minder bang zijn om werk te showcasen, laat jouw werk ziet in een render of vraag mensen om even te komen kijken hoe jouw werk op dan uit ziet.
+>Verder, het team heeft hard gewerkt en een mooi product opgeleverd. Op naar sprint 3!
 
-‌
+### Sprint 3 Retrospective
 
-Verder, het team heeft hard gewerkt en een mooi product opgeleverd. Op naar sprint 3!
+> **Wat ging er goed?**<br>
+> * Robin:
+> * Bob: 
+> * Diego: 
+> * Wim: 
+> * Lucas: 
+> * Noa: 
+> * Faye: 
+
+> **Waar ben je trots op?**<br>
+> * Robin:
+> * Bob: 
+> * Diego: 
+> * Wim: 
+> * Lucas: 
+> * Noa: 
+> * Faye: 
+
+> **Wat ging er minder goed?**<br>
+> * Robin:
+> * Bob: 
+> * Diego: 
+> * Wim: 
+> * Lucas: 
+> * Noa: 
+> * Faye: 
+
+> **Wat kon er beter?**<br>
+> * Robin:
+> * Bob: 
+> * Diego: 
+> * Wim: 
+> * Lucas: 
+> * Noa: 
+> * Faye: 
+
+> **Conclusie:**<br>
 
 ## Sprint Review
 
