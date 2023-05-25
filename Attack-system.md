@@ -32,6 +32,38 @@ public void Attack(Transform targetShip)
 ```
 ## Enemy Attack
 
+When it is the enemies turn per ship we run the statecheck we make a sphere collider around the enemy ship to see if someone is in range if there is we run a foreach loop to see if that ship is still alive and if it is alive we set it to the Attack state and run EnemyAction which later on runs TakeDamage()
+
+```cs
+public void StateCheck()
+{
+    if (_shipScript.shipDead) return;
+    
+    //OverlapSphere returns an array of every Collider of collision layer 'PlayerShips'
+    Collider[] targetColliders = Physics.OverlapSphere(transform.position, (Radius * 0.866f), PlayerShips);
+    
+    if (targetColliders.Length == 0)
+    {
+        _states = WaypointsScript == null ? States.Skip : States.Move;
+        
+        EnemyAction();
+        return;
+    }
+    
+    foreach (Collider targetCollider in targetColliders)
+    {
+        _targetShip = targetCollider.GetComponentInParent<Transform>(); //gets first in the Collider[] to attack it
+
+        _states = States.Skip;
+        
+        if (_targetShip.gameObject.GetComponent<Ship>().shipDead) continue;
+        
+        _states = States.Attack;
+        EnemyAction();
+        return;
+    }
+}
+```
 ## Universal part
 ```cs
 public void TakeDamage(int damageTaken)
