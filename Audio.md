@@ -245,11 +245,7 @@ These small functions saves the updated values into the scriptable object, this 
             break;
         }
     }
-```
 
-
-
-```cs
     /// <summary>
     /// Saves the updated values into the scriptable object.
     /// </summary>
