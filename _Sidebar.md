@@ -3,7 +3,7 @@
 ## [**Home**](https://github.com/Bob-Hoogenboom/Warship/wiki)
 
 ## **Design**
-* [Game Concept](https://github.com/Bob-Hoogenboom/Warship/wiki/Game-Concept)
+* [_🎮Game Concept_](https://github.com/Bob-Hoogenboom/Warship/wiki/Game-Concept)
 * [_🎲 Functional Design_](https://github.com/Bob-Hoogenboom/Warship/wiki/Functional-Design)
 * [_🛠 Technical Design_](https://github.com/Bob-Hoogenboom/Warship/wiki/Technical-Design)
 
