@@ -21,3 +21,4 @@
 * [_🔊 Audio_](https://github.com/Bob-Hoogenboom/Warship/wiki/Audio)
 * [Ally Information](https://github.com/Bob-Hoogenboom/Warship/wiki/Ally-Information)
 * [Turn Manager](https://github.com/Bob-Hoogenboom/Warship/wiki/Turn-Manager)
+* [Turn Manager](https://github.com/Bob-Hoogenboom/Warship/wiki/Player-attack)
