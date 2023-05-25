@@ -32,7 +32,7 @@ public void Attack(Transform targetShip)
 ```
 ## Enemy Attack
 
-When it is the enemies turn per ship we run the statecheck we make a sphere collider around the enemy ship to see if someone is in range if there is we run a foreach loop to see if that ship is still alive and if it is alive we set it to the Attack state and run EnemyAction which later on runs TakeDamage()
+When it is the enemies turn per ship we run the `statecheck()` in the `Enemy.cs` function we make a sphere collider around the enemy ship to see if a player ship is in range if there is we run a foreach loop to see if that ship is still alive. If it is alive we set it to the Attack state and run `EnemyAction()` in the same script which later on runs `TakeDamage()` in the `Ship.cs`.
 
 ```cs
 public void StateCheck()
