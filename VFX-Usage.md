@@ -10,7 +10,7 @@ Currently we make use of a few VFX Effects:
 All of these VFX effects are visible within the game. THe `BoatTrail` is visible when a player moved a boat, or when the enemy boat moves from their position. `HitExplosion` is used when you or the enemy attacks one another. When you damage the other boat, this effect will play. And lastly, Smoke is used when a ship is destroyed.
 <br>
 
-All of these effects are called within Unity events, these Unity events are found in the `Player.cs`, `Enemy.cs` and the `Ship.cs`. In these Unity Events you will have to assign the chosen VFX effect and then give them the `Play()` function. 
+All of these effects are called within Unity events, these Unity events are found in the `Player.cs`, `Enemy.cs` and the `Ship.cs`. In these Unity Events you will have to assign the chosen VFX effect (or Sound effect) and then give them the `Play()` function. 
 
 
 ```cs
