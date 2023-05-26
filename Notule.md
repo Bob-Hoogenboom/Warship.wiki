@@ -237,3 +237,36 @@ https://docs.google.com/presentation/d/1eDwwSk1WMHw_E37LGj8fIbzM-esEZ-xw/edit#sl
 
 ***
 ## Sprint refinements
+
+### Sprint 1 Refinement
+
+As the player, I want to attack enemy ships so I can tactically think about reaching the objective within the game. 
+
+**Solution:** <br>
+We had four different concepts and ideas on how we could improve this refinement.
+* Animation for movements.
+* Muscle flash.
+* Variation in ships.
+* Smoother movement. <br>
+
+Currently we implemented Animation for movement, variation in ships and smoother movement. These three refinements give the most feedback to the player in order to make it feel like you are actually attacking the enemy. <br>
+We also have some plans for making VFX systems in a future sprint to create small explosion when an ally attacks or gets attacked by the enemy.
+
+***
+
+### Sprint 2 Refinement
+
+As a player, I want An User Interface for the main menu where I can pick and click multiple game modes and options. 
+
+**Solution:** <br>
+We have made a full working User Interface for the main menu where the player can change options such as `Audio levels` and `Screen resolutions`, and where they can choose a level in the `Gamemodes Panel`. 
+This User Interface makes sure to remember the players settings and applies them the next time the player plays the game. The levels are listen and shows in the Gamemodes option where you can see a small preview render of the level that the player is going to enter.
+
+***
+
+### Sprint 3 Refinement
+
+In the `Ship.cs`, at the bottom of the `MovementCourtine()` function, is a redundant `else` statement. 
+
+**Solution:** <br>
+In order to fix this, our developer Robin Knol added a `yield break` in the place of this else. This makes sure that the movement of this script is actually stopped, instead of the else which didnt stop the movement.
