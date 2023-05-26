@@ -27,5 +27,17 @@ I found a Tutorial about how to make a hexagon tile movement system. I looked tr
 
 More detail about this attempt can be found in [Hexagon-Grid-System](https://github.com/Bob-Hoogenboom/Warship/wiki/Hexagon-Grid-System)
 
+## 📂Resolution
+
+This game is currently run with a resolution of 1920 x 1080 pixels. 
+Due to some systems running on the amount of pixels on the screen, it may bug when you use a lower resolution. <br>
+
+While developing this game, we found alot of bugs when changing the resolution in-game. When dragging with the camera, or sometimes pressing a button; it will lead to some misplacements of the buttons, or the camera being transported to the wrong position. <br>
+
+<img src= https://github.com/Bob-Hoogenboom/Warship/assets/54799111/5728120b-20ef-4b85-ae62-223882b0d2c8 width= 75% height = auto/> <br>
+
+
+While there are multiple options for resolutions in-game right now, it is recommended that you will use the standard 1920x1080 to get the best gaming experience
+
 
 
