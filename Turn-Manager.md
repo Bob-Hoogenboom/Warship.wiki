@@ -28,3 +28,5 @@ private IEnumerator EndTurn()
     PlayersLeftInScene();
 }
 ```
+
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/51416880/a8b605d9-420c-444c-babe-05b9b80cd336" width=45% height=auto>
