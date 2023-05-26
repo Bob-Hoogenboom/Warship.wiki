@@ -93,6 +93,7 @@ public void TakeDamage(int damageTaken)
 }
 ```
 
-<img src="https://github.com/Bob-Hoogenboom/Warship/assets/51416880/4d022d26-0a71-4962-a187-76148a7d8bce" width=33% height=auto>
-<img src="https://github.com/Bob-Hoogenboom/Warship/assets/51416880/34b2a0c6-a969-419b-b0a5-7cfa10c48dcb" width=33% height=auto>
-<img src="https://github.com/Bob-Hoogenboom/Warship/assets/51416880/fccc094d-bfe1-4797-8c55-179d4dc889d4" width=33% height=auto>
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/51416880/4d022d26-0a71-4962-a187-76148a7d8bce" width=24% height=auto>
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/51416880/34b2a0c6-a969-419b-b0a5-7cfa10c48dcb" width=24% height=auto>
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/51416880/fccc094d-bfe1-4797-8c55-179d4dc889d4" width=24% height=auto>
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/55579218/259e4617-943f-4654-bee4-51b42289ee55" width=24% height=auto>
