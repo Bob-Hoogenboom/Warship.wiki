@@ -30,3 +30,4 @@ private IEnumerator EndTurn()
 ```
 
 <img src="https://github.com/Bob-Hoogenboom/Warship/assets/51416880/a8b605d9-420c-444c-babe-05b9b80cd336" width=45% height=auto>
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/51416880/5f240889-de7d-4812-ac81-c82f2756c3bc" width=45% height=auto>
