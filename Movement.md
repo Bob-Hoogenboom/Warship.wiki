@@ -52,7 +52,7 @@ public void ShowRange(Ship selectedShip, HexGrid hexGrid)
 ```
 
 ## Player Movement
-When the ship has been selected and the area is shown where the player can move the player can select a tile. If the player selects a tile we run the `HandleTerrainSelected()` in `ShipManager.cs` Where we check if that tile is in range if it isn't we unselect the player if it is selected we run the `HandleTargetHexSelected()`. 
+When the ship has been selected and the area is shown where the player can move the player can select a tile. If the player selects a tile we run the `HandleTerrainSelected()` in `ShipManager.cs` Where we check if that tile is in range if it isn't we unselect the player if it is selected we run the `HandleTargetHexSelected()`. First we run the if statement so that we can show off which route the ship takes which allso allows the player to confirm after ward if they want to go here because once the tile gets selected again we run the `MoveShip()` in the `Movement.cs`. which smootly moves to ship to the center of each tile until it reaches the final tile.
 
 ```cs
 public void HandleTerrainSelected(GameObject hexGameObject)
@@ -88,5 +88,13 @@ private void HandleTargetHexSelected(HexData selectedHex)
         if (playerFleet.GetChild(i).GetComponent<Ship>().shipTurn == false) return;
     }
     turnManager.InvokeEndTurn();
+}
+```
+
+```cs
+public void MoveShip(Ship selectedShip, HexGrid hexGrid)
+{
+    selectedShip.MoveTroughPath(_currentPath.Select(pos=> hexGrid.GetTileAt(pos).transform.position).ToList());
+    MovementAudio.Play();
 }
 ```
