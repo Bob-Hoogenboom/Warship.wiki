@@ -196,6 +196,30 @@ After the presentation we were called in by the project client for some tips and
 ### Sprint 3 Review:
 <br>
 
+On friday, 26th of May we had our final sprint review. This day is also the day where we had to showcase our final product to the client. From the moment we began our presentatie, the client was already happy with our presentation and our start-up. We proceeded to show every bit of development and art work to the client. 
+The client was very happy with the end result, especially after play-testing the game. They had alot of feedback about the game: <br>
+
+Positive Feedback:
+* Tutorial has enough information
+* Gameplay is very smooth
+* There is alot of difference compared to the last sprint review
+* They are very happy that the feedback had been implemented in the game.
+* A very well made presentation.
+* Visuals are very attractive in the game give alot of life.
+* Game view was very good.
+* Enemy AI path is different and the way they respond to allied objects.
+* The gameplay feels very good.
+* From the ooks, the teamwork was great!
+
+Negative Feedback:
+* On the ship selection, you cant immediatly zoom out from the ship. You have to drag your mouse across the screen first.
+* Camera movement was very abrupt.
+* There has to be more player feedback.
+* There is no time limit.
+* there needs to be more enemy feedback. Its not clear where the enemy is, what they are doing and how. <br>
+
+Over all they were very happy with the game, they had barely to no complaints about our work. Everybody worked very hard!
+
 
 ## Sprint Presentations
 Sprint Review 1:<br/>
