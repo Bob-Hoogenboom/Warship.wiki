@@ -32,12 +32,12 @@ More detail about this attempt can be found in [Hexagon-Grid-System](https://git
 This game is currently run with a resolution of 1920 x 1080 pixels. 
 Due to some systems running on the amount of pixels on the screen, it may bug when you use a lower resolution. <br>
 
-While developing this game, we found alot of bugs when changing the resolution in-game. When dragging with the camera, or sometimes pressing a button; it will lead to some misplacements of the buttons, or the camera being transported to the wrong position. <br>
+While developing this game, we found a lot of bugs when changing the resolution in-game. When dragging with the camera, or sometimes pressing a button; it will lead to some misplacements of the buttons, or the camera being transported to the wrong position. <br>
 
 <img src= https://github.com/Bob-Hoogenboom/Warship/assets/54799111/5728120b-20ef-4b85-ae62-223882b0d2c8 width= 55% height = auto/> <br>
 
 
-While there are multiple options for resolutions in-game right now, it is recommended that you will use the standard 1920x1080 to get the best gaming experience
+While there are multiple options for resolutions in-game right now, it is recommended that you will use the standard 1920x1080 to get the best gaming experience. But we have to manually fix every button to an ankhor point and change the way the camera calculates with pixel resolution in the future and test it a lot.
 
 
 
