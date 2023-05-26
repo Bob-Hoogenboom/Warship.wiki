@@ -34,7 +34,7 @@ It first shoots a raycast and extracts the hit position of the raycast in the wo
 
 Then it zooms in on the Selected ship by a set amount and stays zoomed in until the player moves the camera away from the selected ship.
 
-```csahrp    
+```csharp    
 private IEnumerator IsInFocus(Vector3 focusPosition)
     {
         while (Vector3.Distance(transform.position, focusPosition) <= 1f) 
