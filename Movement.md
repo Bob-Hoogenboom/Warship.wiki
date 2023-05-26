@@ -1,7 +1,8 @@
-# Player Movement
 ## Player Selection
 
 When the player selects a player ship, we run the `HandleShipSelected()` function in the `ShipManager.cs` script to activate the ship movement preparation code called `PrepareShipForMovement()`. We then activate the glow to let the player know which ship has been selected, using the `ShowRange()` function in `Movement.cs`.
+
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/55579218/086f05dd-1ea7-41f2-9e06-77329bd40bf6" Width= 60%>
 
 
 ```cs
@@ -53,7 +54,16 @@ public void ShowRange(Ship selectedShip, HexGrid hexGrid)
 ```
 
 ## Player Movement
-Once the ship has been selected and the area where the player can move is shown, the player can select a tile. If the player selects a tile, we run the `HandleTerrainSelected()` function in `ShipManager.cs`. We check if that tile is within range, and if it isn't, we unselect the player. If it is within range, we run the `HandleTargetHexSelected()` function. First, we use an if statement to show the route the ship will take, allowing the player to confirm if they want to go there. Once the tile is selected again, we run the `MoveShip()` function in `Movement.cs`, which smoothly moves the ship to the center of each tile until it reaches the final tile.
+Once the ship has been selected and the area where the player can move is shown, the player can select a tile. If the player selects a tile, we run the `HandleTerrainSelected()` function in `ShipManager.cs`. We check if that tile is within range, and if it isn't, we unselect the player. If it is within range, we run the `HandleTargetHexSelected()` function. First, we use an if statement to show the route the ship will take, allowing the player to confirm if they want to go there. 
+
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/55579218/621d512d-13cd-4a1e-8727-1d129a12a132" Width= 60%>
+
+Once the tile is selected again, we run the `MoveShip()` function in `Movement.cs`, which smoothly moves the ship to the center of each tile until it reaches the final tile.
+
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/55579218/10758638-5264-4091-927f-47ea4524e9f3" Width= 60%>
+
+
+
 
 ```cs
 public void HandleTerrainSelected(GameObject hexGameObject)
