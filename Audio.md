@@ -76,7 +76,7 @@ public class AudioSliders : MonoBehaviour
 ```
 <br>
 
-<img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/3c3331fe-d52d-4d84-b08c-dfa8bfbea3cf" width=65% height=auto>
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/3c3331fe-d52d-4d84-b08c-dfa8bfbea3cf" width=75% height=auto> <br>
 
 In-game we actually want to save the news changed values to the scriptable object, so with this small function we update the given values to the profile and keep it there until the player changes the values once again.
 ```cs
