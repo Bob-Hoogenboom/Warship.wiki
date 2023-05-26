@@ -173,6 +173,19 @@ On thursday 6th of April 2023 we had our first Sprint review for the client of t
 ***
 ### Sprint 2 Review:
 <br>
+On Wednesday, 36th of April, we had our second sprint review for the client of this project. We had lots of feedback that was both postive and negative which we can use to further improve our gameplay. We had less questions during the presentation but more feedback about our current game version.
+
+Positive Feedback:
+* The models for the ships were really well done!
+* The other small props throughout the scene were nice and gave alot of life to the scene itself.
+
+Negative Feedback:
+* There is no feedback for the attack function, add an explosion particle or any form of feedback.
+* Presentation was more improvised than trained.
+* There is no wind condition in the game yet.
+* Water shader is too realistic compared to the rest of the art style. <br>
+
+After the presentation we were called in by the project client for some tips and other information that was required for this project. We got alot of useful information which gave us the push we needed to further improve the game and its gameplay.
 
 ***
 ### Sprint 3 Review:
