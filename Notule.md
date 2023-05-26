@@ -43,7 +43,9 @@ We track our daily stand ups and stand down in a different document in order to 
 > * Noa: To-Do's maken en betere planning bijhouden en onderhouden als scru master. is iedreen bezig met zijn/haar taak en heeft iedereen er 1 gepakt?
 > * Faye: Sneller overstappen op communicatie. i.p.v zelf te lang blijven hangen op dingen.
 
-> **Conclusie:**<br>
+> **Conclusie:**<br> 
+> Het begin van het project verliep soepel en het werktempo lag hoog. Het concept was snel vast gesteld en de communicatie was goed, er werd niet zomaar iets uitgevoerd zonder overleg en alles werd goed besproken. Het verzinnen van de To-do’s heeft verbetering nodig, er was veel chaos omdat teamgenoten soms met de veel to-do’s zaten of te weinig. De stand-ups hebben ook meer consistentie nodig, soms begint het team optijd, en op andere momenten zijn wij 30 minuten te laat.
+Verder ging de samen werking goed en kunnen wij snel doorwerken in sprint 2!
 
 
 ### Sprint 2 Retrospective
