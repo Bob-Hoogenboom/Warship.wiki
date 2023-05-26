@@ -28,7 +28,7 @@ All of these effects are called within Unity events, these Unity events are foun
        ///attack script
     }
 ``` 
-## In the editor
+## In editor
 
 <img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/d69e802b-13d9-44a5-addd-e553a48dc04b" width=45% height=auto>
 
