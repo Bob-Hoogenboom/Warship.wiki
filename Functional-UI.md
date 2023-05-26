@@ -7,6 +7,12 @@ The `Main Menu` currently consists out of 3 different buttons:
 * Options
 * Exit <br/>
 
+### Menu Flowchart
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/74c16069-9b64-4402-a5c8-05fb1e9a6cb1" width=45% height=auto> <br>
+
+### Options Flowchart
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/9c2ad0f6-36b0-4b74-9010-0c8be7e04a16" width=45% height=auto> <br>
+
 ## MenuManager
 
 All 3 buttons in the `Main Menu` have functions that either lead to another panel/menu, or will have another function like quitting the game. All these functions are handled in one single script called `MenuManager`.<br/>
@@ -22,8 +28,12 @@ The first function called `HandlePanels` manages the panels. This script can onl
         if (currentPanel == null) return;
             currentPanel = nextPanel[i];
     }
-``` 
+```  
 <br/>
+
+### HandlePanels() Flowchart
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/ea670e6f-9a7f-4cbd-9fae-f7b5580e11ba" width=45% height=auto> <br>
+
 
 The second function, `LoadScene`, has one simple function which is to load the desired Scene/Level for the players. This function makes use of the `SceneManagement` class which gives a developer the ability access Unity scenes through code.
 ```cs
