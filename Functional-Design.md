@@ -26,7 +26,7 @@ Client:
 Questable
 Product owner:
 - Bob HoogenBoom (Lead Developer)
-- Lucas de Kuyper (Lead Artist)
+- Noa Doorenspleet (Lead Artist)
 
 Team
 - Artists
