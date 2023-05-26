@@ -1,7 +1,7 @@
 # Attack system
 ## Player attack
 
-When an enemy ship gets selected we run the `AttackEnemy()` function in `ShipManager.cs`. We call this from here to allow the `ShipManager.cs` to easily share the data of the `SelectedPlayerShip` which we can then use to calculate how much damage the enemy ship takes. Once we get to the `Player.cs` to run the `Attack(Transform targetShip)` funciton we make a sphere collider to see if an enemy is in range. Then we check through a foreach loop which is is the selected target from there on we run the `TakeDamage()` script in `Ship.cs`.
+When an enemy ship is selected, we run the `AttackEnemy()` function in `ShipManager.cs`. We call this function to allow `ShipManager.cs` to easily share the data of the `SelectedPlayerShip`, which we can then use to calculate how much damage the enemy ship takes. Once we reach `Player.cs` to execute the `Attack(Transform targetShip)` function, we create a sphere collider to check if an enemy is within range. Then, using a foreach loop, we determine the selected target and proceed to execute the `TakeDamage()` script in `Ship.cs`.
 
 ```cs
 public void AttackEnemy()
@@ -32,7 +32,7 @@ public void Attack(Transform targetShip)
 ```
 ## Enemy Attack
 
-When it is the enemies turn per ship we run the `statecheck()` in the `Enemy.cs` function we make a sphere collider around the enemy ship to see if a player ship is in range if there is we run a foreach loop to see if that ship is still alive. If it is alive we set it to the Attack state and run `EnemyAction()` in the same script which later on runs `TakeDamage()` in the `Ship.cs`.
+During the enemy's turn for each ship, we execute the `StateCheck()` function in `Enemy.cs`. We create a sphere collider around the enemy ship to check if a player ship is within range. If a player ship is detected, we use a foreach loop to verify if the ship is still alive. If it is, we set it to the attack state and execute `EnemyAction()` within the same script, which later triggers `TakeDamage()` in `Ship.cs`.
 
 ```cs
 public void StateCheck()
@@ -66,7 +66,7 @@ public void StateCheck()
 ```
 ## Universal part
 
-When either the enemy or the player deal damage the last code execute will be `TakeDamage()` in `Ship.cs`. this will remove the value from the healthbar and then check wheter the healthbar is less than 0. If it is we run code to make the ship sink, turn off the healthbar and tell the ship it is dead so the player cannot interact with it anymore and the enemies cannot fire on it anymore.
+When either the enemy or the player inflicts damage, the last code to execute will be `TakeDamage()` in `Ship.cs`. This function removes the value from the health bar and checks if the health bar is less than 0. If it is, we execute code to make the ship sink, turn off the health bar, and mark the ship as dead so that the player can no longer interact with it and enemies cannot fire upon it.
 
 ```cs
 public void TakeDamage(int damageTaken)
