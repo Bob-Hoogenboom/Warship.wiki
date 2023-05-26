@@ -44,6 +44,9 @@ The second function, `LoadScene`, has one simple function which is to load the d
 ```
 <br/>
 
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/870a346b-a183-4c46-849a-b5645cc0bd74" width=75% height=auto> <br>
+
+
 The third and last function is also a simple function called `QuitGame`. This function can be added to a button in order to give the player the option to quit the game entirely.
 ```cs
     public void QuitGame()
