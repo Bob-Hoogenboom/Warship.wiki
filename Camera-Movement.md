@@ -1,4 +1,4 @@
-## Camera Panning
+## 🔃Camera Panning
 
 <img src="https://github.com/Bob-Hoogenboom/Warship/assets/55579218/48d8901d-cefe-4cca-88fa-364d4e579a11" width=75% height=auto>
 <br> The panning is done by saving the first mouse position when the player clicks and holds. When the player drags it updates the new location and calculates the distance between clicking and the new updated mouse position.
@@ -20,12 +20,12 @@ private Vector2 ScaleScreenToWorldSize(float camAspect, float camFOV, float camS
 Then the camera's position is simply replaced by the new calculated position.
 
 
-## Camera Zoom
+## 🔎Camera Zoom
 
 <br><img src="https://github.com/Bob-Hoogenboom/Warship/assets/55579218/971d6833-b826-4f82-a1d7-921b60bb4dfc" width=75% height=auto>
 <br> when the player scrolls the mouse wheel. The scrollAxis value is read by the camera script and its just simply multiplied by the zooming speed. Then it changes the Field of View of the camera to be more zoomed in.
 
-## Camera Focus
+## 👓Camera Focus
 
 <br><img src="https://github.com/Bob-Hoogenboom/Warship/assets/55579218/893ae871-93c8-41e9-94de-5e018871c071" width=75% height=auto>
 <br> The focus is intresting because it is basicly a combination of the  'Camera Zoom' and the 'Camera Panning'.
