@@ -87,3 +87,15 @@ Negative Feedback:
 * Sjors also liked to see his attack range.
 
 Gameplay test footage: [Youtube](https://www.youtube.com/watch?v=S8dQ-rlJDrw)
+
+***
+
+### User-Test by Bobby<br>
+
+Name tester: Robin Schuur<br>
+Date: 25-05-2023, 16:00 <br>
+Version: V1.1.2 <br>
+
+Robin commented on the fact that when you select the ship it becomes blue but the area you can travel to becomes blue which he found wierd. He also had trouble figuring out wheter he could hit a ship or not as it was not clearly clarified just like how it was not clear which ship has already moved and which one didn't. He also voiced a preference for numbers related to health and damage. He would also like to have a random crit chance and see the ships deal more damage based on the distance from the target to mix up the strategy in the moment a bit more which would also allow the game to be a bit more challaging as he thought it was a bit too easy. He also wants to see more of the scene but because the camera can't be turned he was unable to. 
+
+He also found a new bug where the he first selected a ship and then selected a enemy out of range which would trigger the attack sound
