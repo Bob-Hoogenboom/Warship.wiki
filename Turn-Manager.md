@@ -1,6 +1,6 @@
 # Turn Manager
 
-The `TurnManager` is a script that is used to separate the player and enemy actions in different turns. This is done by first telling the player that their turn has ended. Then through an `EndMovement()` function, we make it impossible for the remaining player ships to move. Then we loop through the children of the `enemyFleet` and call the `Enemy` script function `StateCheck()` which allows the enemy to figure out which action they need to take. Then we finish up by calling `EndMovement()` again to make it possible again for the player to move.
+The `TurnManager` is a script used to separate player and enemy actions into different turns. This is achieved by notifying the player that their turn has ended. By invoking the `EndMovement()` function, the remaining player ships are prevented from moving. Next, the script iterates through the children of the `enemyFleet` object and calls the `StateCheck()` function of the `Enemy` script, allowing the enemy to determine its next action. Finally, the `EndMovement()` function is called again to allow the player to move once more.
 
 ```cs
 private IEnumerator EndTurn()
