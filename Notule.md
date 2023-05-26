@@ -134,10 +134,7 @@ Verder ging de samen werking goed en kunnen wij snel doorwerken in sprint 2!
 > De communicatie ging goed binnen het team, er waren weinig tot geen problemen. Hierdoor konden wij een hele goede oplevering brengen aan de klant. Onderling waren wij het er ook over eens dat de visual effects heel erg goed waren voor de game.
 > We waren wel laat met problemen oplossen, die hebben wij letterlijk last minute moeten doen. De documentatie was ook te laat aan begonnen, wij waren pas in de laatste week/twee weken echt begonnen met documentatie over onze features. 
 > Verder moeten wij onze stand-up/downs beter bijhouden en opschrijven voor het team.
-
-
-
-Goed gewerkt iedereen, ben super trost op jullie!!
+> Goed gewerkt iedereen, ben super trost op jullie!!
 
 ## Sprint Review
 
