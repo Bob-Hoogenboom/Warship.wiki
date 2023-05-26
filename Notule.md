@@ -94,42 +94,50 @@ Verder ging de samen werking goed en kunnen wij snel doorwerken in sprint 2!
 ### Sprint 3 Retrospective
 
 > **Wat ging er goed?**<br>
-> * Robin:
-> * Bob: 
-> * Diego: 
-> * Wim: 
-> * Lucas: 
-> * Noa: 
-> * Faye: 
+> * Robin: Doorzetten in de laaste weken.
+> * Bob: Feedback verwerking en presenteren.
+> * Diego: Presentatie ging super goed, het team heeft heel goed samengewerkt en een mooi product opgeleverd.
+> * Wim: Dat we alle art af hebben kunnen krijgen.
+> * Lucas: De laatste toevoegingen en afwerking gingen goed.
+> * Noa: De art is clean en af, echt iets om trots op te zijn including dev work.
+> * Faye: Duidelijke samenwerking en goed gericht gewerkt.
 
 > **Waar ben je trots op?**<br>
-> * Robin:
-> * Bob: 
-> * Diego: 
-> * Wim: 
-> * Lucas: 
-> * Noa: 
-> * Faye: 
+> * Robin: Dat we een product hebben kunnen afmaken,
+> * Bob: De oplevering van het project. we hebben keihard gebeukt deze sprint.
+> * Diego: Op het team en onze mooie game, we hebben een werkend product opgeleverd.
+> * Wim: Dat we een werkende game hebben en dat we basically alles erin hebben gekregen dat we wilden! :)
+> * Lucas: Deze laatste paar weken hebben we er met zn allen alles uit gehaald. De mensen van de marine zijn blij en ik vond sowieso al dat we heel trots mochten zijn op ons eindwerk.
+> * Noa: De whole game (naast de bug).
+> * Faye: De communicatie.
 
 > **Wat ging er minder goed?**<br>
-> * Robin:
-> * Bob: 
-> * Diego: 
-> * Wim: 
-> * Lucas: 
-> * Noa: 
-> * Faye: 
+> * Robin: Documentatie werd heel erg geneergd aan het begin.
+> * Bob: Notule was langzaam, uiteindelijk was documentatie ook best wel gerushed en we zijn af en toe best wel lax geweest met de trello.
+> * Diego: Notule gingen een beetje langzaam op het einde, maar zijn wel ingevuld.
+> * Wim: Riggen, heb geen ervaring erin.
+> * Lucas: Bij de naming conventions zaten er soms toch nog hier en daar wat foutjes bij mij.
+> * Noa: Voor mijzelf was het de art lead zijn, ik lette minder op mijn teamgenoten dan ik had moeten doen.
+> * Faye: Last minute camera problemen.
 
 > **Wat kon er beter?**<br>
-> * Robin:
-> * Bob: 
-> * Diego: 
-> * Wim: 
-> * Lucas: 
-> * Noa: 
-> * Faye: 
+> * Robin: De focus op documentatie.
+> * Bob: Veel eerder basic documentatie maken zodat het later niet een probleem werd & daily stand-yp vaker updaten per persoon. Diego heeft best wel vaak announced dat het nog niet 100% pp is ingevuld.
+> * Diego: Ik moet eerder om hulp vragen.
+> * Wim: Eerder zeggen als iets niet lukt.
+> * Lucas: De camera zooming. maar, dat is minor vind ik.
+> * Noa: Terug op art lead, ik mocht wel meer bij m’n teamgenoten langs gaan. communicatie was wel beter, maar mocht nog beter ook.
+> * Faye: De camera en iets meer variatie in de ui knoppen in het menu- tutorial screen.
 
 > **Conclusie:**<br>
+> Wij hebben als team een heel mooi product op kunnen leveren waar de klant trots en blij mee is. De presentatie was ook zeker van top kwaliteit en was zeer duidelijk voor de klant.
+> De communicatie ging goed binnen het team, er waren weinig tot geen problemen. Hierdoor konden wij een hele goede oplevering brengen aan de klant. Onderling waren wij het er ook over eens dat de visual effects heel erg goed waren voor de game.
+> We waren wel laat met problemen oplossen, die hebben wij letterlijk last minute moeten doen. De documentatie was ook te laat aan begonnen, wij waren pas in de laatste week/twee weken echt begonnen met documentatie over onze features. 
+> Verder moeten wij onze stand-up/downs beter bijhouden en opschrijven voor het team.
+
+
+
+Goed gewerkt iedereen, ben super trost op jullie!!
 
 ## Sprint Review
 
