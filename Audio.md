@@ -74,6 +74,9 @@ public class AudioSliders : MonoBehaviour
         });
     }
 ```
+<br>
+
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/3c3331fe-d52d-4d84-b08c-dfa8bfbea3cf" width=65% height=auto>
 
 In-game we actually want to save the news changed values to the scriptable object, so with this small function we update the given values to the profile and keep it there until the player changes the values once again.
 ```cs
@@ -308,7 +311,7 @@ public class AmbientSoundsManager : MonoBehaviour
 }
 ```
 
-## Visual Sheet
+## Flow Charts
 
 ### Audio Manager
 <img src="https://github.com/Bob-Hoogenboom/Warship/assets/54799111/9c97b322-eda6-4ff8-81f2-688259f2f838" width=65% height=auto>
