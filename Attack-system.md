@@ -92,3 +92,5 @@ public void TakeDamage(int damageTaken)
     destroyedShip.GetComponent<Ship>().shipDead = true;
 }
 ```
+
+<img src="https://github.com/Bob-Hoogenboom/Warship/assets/51416880/4d022d26-0a71-4962-a187-76148a7d8bce" width=45% height=auto>
