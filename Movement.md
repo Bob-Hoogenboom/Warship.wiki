@@ -1,7 +1,8 @@
 # Player Movement
 ## Player Selection
 
-When the player selects a player ship we run the `HandleShipSelected()` in the `ShipManager.cs` function to activate the ship movement preparation code called `PrepareShipForMovement()` in the same code. We then activate the glow to allow the playet to know which ship has been selected then through the `ShowRange()` function in `Movement.cs`.
+When the player selects a player ship, we run the `HandleShipSelected()` function in the `ShipManager.cs` script to activate the ship movement preparation code called `PrepareShipForMovement()`. We then activate the glow to let the player know which ship has been selected, using the `ShowRange()` function in `Movement.cs`.
+
 
 ```cs
 public void HandleShipSelected(GameObject ship)
@@ -52,7 +53,7 @@ public void ShowRange(Ship selectedShip, HexGrid hexGrid)
 ```
 
 ## Player Movement
-When the ship has been selected and the area is shown where the player can move the player can select a tile. If the player selects a tile we run the `HandleTerrainSelected()` in `ShipManager.cs` Where we check if that tile is in range if it isn't we unselect the player if it is selected we run the `HandleTargetHexSelected()`. First we run the if statement so that we can show off which route the ship takes which allso allows the player to confirm after ward if they want to go here because once the tile gets selected again we run the `MoveShip()` in the `Movement.cs`. which smootly moves to ship to the center of each tile until it reaches the final tile.
+Once the ship has been selected and the area where the player can move is shown, the player can select a tile. If the player selects a tile, we run the `HandleTerrainSelected()` function in `ShipManager.cs`. We check if that tile is within range, and if it isn't, we unselect the player. If it is within range, we run the `HandleTargetHexSelected()` function. First, we use an if statement to show the route the ship will take, allowing the player to confirm if they want to go there. Once the tile is selected again, we run the `MoveShip()` function in `Movement.cs`, which smoothly moves the ship to the center of each tile until it reaches the final tile.
 
 ```cs
 public void HandleTerrainSelected(GameObject hexGameObject)
